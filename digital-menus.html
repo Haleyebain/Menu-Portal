@@ -147,6 +147,7 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 .st .pr{color:#F0DD90}
 .st .bdg{position:absolute;width:113px;height:40px;display:block}
 .st .cmsg{position:absolute;left:720px;width:480px;text-align:center;white-space:pre-line;text-wrap:balance;color:#F0DD90;font-weight:500;letter-spacing:.01em}
+.st .cmsg2{position:absolute;white-space:pre;color:#F0DD90;font-weight:500;letter-spacing:.056em;line-height:1}
 .st .hp{position:absolute;left:0;right:0;text-align:center;color:#F0DD90;line-height:1;font-weight:500;letter-spacing:.01em}
 </style>
 </head>
@@ -186,15 +187,19 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 "use strict";
 /* Restaurants with digital boards. More restaurants are added here as their boards are built. */
 const PROPS = [
-  { id: "sundeck", name: "Sundeck", art: "assets/digital/sundeck/", boards: ["pizza", "wok", "soup", "grill1", "grill2", "grill3"] },
+  { id: "sundeck", name: "Sundeck", art: "assets/digital/sundeck/", boards: ["pizza", "wok", "soup", "grill1", "grill2", "grill3"],
+    closed: ["closedA", "closedD"] },   /* the Closed tab: shown together, exported only when picked */
 ];
-const ART_V = "?v=20261125";
+const ART_V = "?v=20261127";
 const GOLD = "#F0DD90";
 /* Layout, measured from the design files (pixels on a 1920 × 1080 board).
    S name size · nameP name line pitch · ds/dl description size and line pitch ·
    nd name baseline to first description baseline · gap last baseline to next item's cap top ·
    optP pitch of option lines (SIDE / BASKET) · addNd pitch of small add-on lines (Add Chili) */
 const BOARDS = {
+  closedA: { name: "Closed (logo)", file: "Sundeck_Closed_Logo", art: "closed-logo.png", kind: "closed" },
+  /* message screen: gold Avenir Medium caps centred under the rule, baseline 857, as in the design */
+  closedD: { name: "Closed (message)", file: "Sundeck_Closed_Message", art: "closed-msg.png", kind: "closed", msg: { base: 857, S: 109, maxW: 1700, minS: 56 } },
   pizza:  { name: "Pizza", file: "Sundeck_Pizza", art: "pizza.png", kind: "rows", S: 56,
             /* rowCaps: where the rows sit when 3, 2 or 1 of them have something showing, so a hidden row closes up */
             rowCaps: { 3: [495, 675, 828], 2: [495, 764], 1: [620] },
@@ -251,6 +256,18 @@ function priceHTML(price, thin) { return price ? `<span class="sep${thin ? " thi
 /* draws one board into a .st element; returns true when something runs past its space */
 function layout(st, bid, live) {
   const B = BOARDS[bid], d = S.doc, I = d.items, tag = id => live ? ` data-id="${id}"` : "";
+  if (B.kind === "closed") {
+    st.innerHTML = `<img class="art" alt="" src="${P().art}${B.art}${ART_V}">`;
+    const msg = B.msg && String((d.closed && d.closed.msg) || "").trim().replace(/\s*\n\s*/g, " ");
+    if (!msg) return false;
+    const el = document.createElement("div"); el.className = "cmsg2"; el.textContent = msg; if (live) el.dataset.id = "closed-msg"; st.appendChild(el);
+    const ink = () => { const r = document.createRange(); r.selectNodeContents(el); const a = r.getBoundingClientRect(), z = st.getBoundingClientRect().width / 1920 || 1; return a.width / z; };
+    let fs = B.msg.S;   /* same size as the design; smaller for a longer line */
+    for (; ; fs -= 2) { el.style.fontSize = fs + "px"; if (ink() <= B.msg.maxW || fs <= B.msg.minS) break; }
+    el.style.top = (B.msg.base - baseOff(st, 500, fs, fs)) + "px";
+    el.style.left = (960 - (ink() - fs * 0.056) / 2) + "px";   /* the spacing after the last letter doesn't count */
+    return ink() > B.msg.maxW;
+  }
   if (bid === "wok" && d.wok.closed) {
     st.innerHTML = `<img class="art" alt="" src="${P().art}wok-closed.png${ART_V}">`;
     const msg = String(d.wok.closedText || "").trim();
@@ -414,10 +431,17 @@ function renderEditor() {
     const hid = boardItems(b).filter(id => d.items[id]?.hidden).length;
     const sub = b === "wok" && d.wok.closed ? "Closed screen on" : `${n} items${hid ? ` · ${hid} hidden` : ""}`;
     return `<button class="tab" role="tab" aria-selected="${b === S.board}" data-act="tab" data-b="${b}"><b>${esc(BOARDS[b].name)}</b><small>${sub}</small></button>`;
-  }).join("");
+  }).join("") + ((p.closed || []).length ? `<button class="tab" role="tab" aria-selected="${BOARDS[S.board].kind === "closed"}" data-act="tab" data-b="${p.closed[0]}"><b>Closed</b><small>${p.closed.length} screens</small></button>` : "");
   let body = `<div class="banner" id="overBanner"${S.over ? "" : " hidden"}>Text on this board runs past its space. Shorten the special, or hide an item.</div>`;
   body += `<p class="hint" style="margin:0">${S.canPrice ? "You can show or hide items, move dishes between columns, edit specials, set prices and change the Wok lineup." : "You can show or hide items, move dishes between columns, edit specials and change the Wok lineup. Prices are set by F&amp;B leadership."} Changes save automatically. When you’re done, click Export &amp; Send: the six boards download and a new email opens in your company Outlook.</p>`;
-  if (S.board === "wok") {
+  if (BOARDS[S.board].kind === "closed") {
+    const shows = b => S.board === b ? `<span class="hint">Showing in the preview</span>` : `<button class="btn" data-act="tab" data-b="${b}">Preview</button>`;
+    body += `<section class="card"><div class="card-h"><b>Logo screen</b>${shows("closedA")}</div><div class="card-b"><p class="hint" style="margin:0">The Sundeck logo on its own. Nothing to edit.</p></div></section>`;
+    body += `<section class="card"><div class="card-h"><b>Message screen</b>${shows("closedD")}</div><div class="card-b">
+      <label style="display:grid;gap:4px"><span><b>Message under the logo</b> <span class="hint">One line, in capitals on the screen. Longer messages print a little smaller.</span></span>
+      <textarea rows="1" data-k="closed.msg" maxlength="60" placeholder="e.g. HOT FOOD SERVED AT 11AM" aria-label="Message on the closed screen"${S.canWrite ? "" : " readonly"} style="width:100%;border:1px solid var(--line-2);border-radius:5px;padding:6px 8px;resize:none;overflow:hidden;font:inherit;text-transform:uppercase">${esc(d.closed?.msg || "")}</textarea></label>
+      <p class="hint" style="margin:0">Closed screens download from Export when you tick them. Export &amp; Send still sends the six menu boards.</p></div></section>`;
+  } else if (S.board === "wok") {
     body += `<section class="card"><div class="card-h"><b>Wok station</b></div><div class="card-b">
       <label class="switch"><input type="checkbox" data-act="closed"${d.wok.closed ? " checked" : ""}${S.canWrite ? "" : " disabled"}> <span><b>Wok closed</b><br><span class="hint">Shows the Sundeck closed screen (Grill and Pizza arrows) instead of the menu.</span></span></label>
       <label class="fld" style="display:grid;gap:4px"><span><b>Message on the closed screen</b> <span class="hint">Shows between GRILL and PIZZA. Leave empty for none.</span></span>
@@ -454,7 +478,9 @@ function setPath(o, path, v) { const k = path.split("."); for (let i = 0; i < k.
 ed.addEventListener("input", e => {
   const t = e.target; if (!t.dataset.k || !S.canWrite) return;
   if (t.tagName === "TEXTAREA") fitTA(t);
-  setPath(S.doc, t.dataset.k, t.value); changed(false);
+  let v = t.value;
+  if (t.dataset.k === "closed.msg") { v = v.toUpperCase().replace(/\n/g, " "); if (S.board !== "closedD") { S.board = "closedD"; setPath(S.doc, t.dataset.k, v); changed(false); renderPreview(); return; } }
+  setPath(S.doc, t.dataset.k, v); changed(false);
 });
 ed.addEventListener("change", e => {
   const t = e.target;
@@ -584,6 +610,7 @@ function normalize(doc) {
   const all = new Set([...doc.wok.slots, ...doc.wok.pool]);
   for (const id of [...seed.wok.slots, ...seed.wok.pool]) if (!all.has(id)) doc.wok.pool.push(id);
   if (typeof doc.wok.closedText !== "string") doc.wok.closedText = "";
+  if (!doc.closed || typeof doc.closed.msg !== "string") doc.closed = clone(seed.closed || { msg: "" });
   /* column layout: keep the saved order, drop anything that doesn't belong, put new dishes in their usual column */
   if (doc.cols && typeof doc.cols === "object") {
     for (const bid of Object.keys(doc.cols)) {
@@ -697,7 +724,8 @@ function xSync() { const n = xChecked().length; $("#xgo").disabled = !n; $("#xgo
 function xOpen(open) {
   if (open) {
     const prev = xpick.dataset.prop === S.prop ? new Set(xChecked()) : null;
-    $("#xlist").innerHTML = P().boards.map(b => `<label class="xr"><input type="checkbox" value="${b}"${!prev || prev.has(b) ? " checked" : ""}>${esc(BOARDS[b].name)}</label>`).join("");
+    /* menu boards start ticked; closed screens only when someone ticks them */
+    $("#xlist").innerHTML = [...P().boards, ...(P().closed || [])].map(b => `<label class="xr"><input type="checkbox" value="${b}"${prev ? (prev.has(b) ? " checked" : "") : (BOARDS[b].kind === "closed" ? "" : " checked")}>${esc(BOARDS[b].name)}</label>`).join("");
     xpick.dataset.prop = S.prop; xSync();
   }
   xpick.hidden = !open; xBtn.setAttribute("aria-expanded", String(open));
