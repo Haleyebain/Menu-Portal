@@ -3,7 +3,8 @@
 //
 //   Every code with the Digital Menus tool: show or hide items, edit items marked
 //   special (name, ingredients, price), swap dishes between the Wok board and the
-//   rotating items, switch the Wok closed screen on or off and write its message, move dishes up, down
+//   rotating items, switch the Wok closed screen on or off and write its message, write the
+//   message on the Closed screen, move dishes up, down
 //   and between the two columns of the Soup and Grill boards.
 //   Codes with digital-pricing: also every price.
 //   Nobody: item names and descriptions that aren't specials, which items exist,
@@ -35,6 +36,7 @@ function locked(doc, canPrice) {
     for (const o of Array.isArray(it.opts) ? it.opts : []) if (o && (canPrice || it.special)) delete o.price;
   }
   delete d.cols;   // column layout is free to change; wellFormed() keeps each dish on its own board
+  delete d.closed;   // the Closed screen message is free to change; wellFormed() checks it
   if (d.wok && typeof d.wok === "object") {
     delete d.wok.closed; delete d.wok.closedText;
     if (canPrice) delete d.wok.price;
@@ -58,6 +60,8 @@ function wellFormed(doc) {
   if (![...w.slots, ...w.pool].every(id => doc.items[id])) return false;
   if (w.price != null && (typeof w.price !== "string" || w.price.length > 40)) return false;
   if (w.closedText != null && (typeof w.closedText !== "string" || w.closedText.length > 200)) return false;
+  if (doc.closed != null && (typeof doc.closed !== "object" || Array.isArray(doc.closed) || Object.keys(doc.closed).some(k => k !== "msg") ||
+      typeof doc.closed.msg !== "string" || doc.closed.msg.length > 120)) return false;
   if (doc.cols != null) {
     if (typeof doc.cols !== "object" || Array.isArray(doc.cols)) return false;
     for (const [bid, cols] of Object.entries(doc.cols)) {
