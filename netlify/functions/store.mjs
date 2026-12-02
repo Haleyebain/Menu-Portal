@@ -32,7 +32,7 @@ function propertyOf(bucket, coll, id, data) {
   if (bucket === "digital-menus") return DIGITAL_PROPS.includes(id) ? id : null;   // one document per restaurant
   const menuId = coll === "history" ? String(data?.menu || id.replace(/-\d+$/, "")) : id;
   const p = menuId.split("-")[0];
-  return ["sams", "alpin", "cabin", "c9", "elk", "up4", "twocreeks", "cliffhouse", "backyard", "catering"].includes(p) ? p : null;
+  return ["sams", "alpin", "cabin", "c9", "elk", "up4", "twocreeks", "cliffhouse", "backyard", "catering", "ullrhof"].includes(p) ? p : null;
 }
 const allowed = (meta, prop) => meta.allProperties || prop === "*" || (prop && meta.properties.includes(prop));
 
