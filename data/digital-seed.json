@@ -435,5 +435,500 @@
     "closed": {
       "msg": "HOT FOOD SERVED AT 11AM"
     }
+  },
+  "ullrhof": {
+    "items": {
+      "uh-classic": {
+        "name": "ULLRHOF CLASSIC DOUBLE*",
+        "desc": "",
+        "price": "$24",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-combo": {
+        "name": "ULLR COMBO*",
+        "desc": "",
+        "price": "$29",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-freefall": {
+        "name": "FREEFALL DOUBLE*",
+        "desc": "",
+        "price": "$24",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-longshot": {
+        "name": "LONG SHOT*",
+        "desc": "",
+        "price": "$38",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-sheer": {
+        "name": "SHEER BLISS*",
+        "desc": "",
+        "price": "$23",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-sneaky": {
+        "name": "SNEAKY'S",
+        "desc": "",
+        "price": "$23",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-jack": {
+        "name": "JACK OF HEARTS",
+        "desc": "",
+        "price": "$23",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-kidsgc": {
+        "name": "KIDS GRILLED CHEESE",
+        "desc": "",
+        "price": "$10",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-swaps": {
+        "name": "FRESH SWAPS (yellow box)",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-tendies": {
+        "name": "TENDIES & FRIES",
+        "desc": "",
+        "price": "$19",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-maxpark": {
+        "name": "MAX PARK",
+        "desc": "",
+        "price": "$18",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-fries": {
+        "name": "FRIES",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-sweetfries": {
+        "name": "SWEET POTATO FRIES",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-curds": {
+        "name": "WISCO CHEESE CURDS",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-rings": {
+        "name": "ONION RINGS",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-shishitos": {
+        "name": "BLISTERED SHISHITOS",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-pickles": {
+        "name": "FRIED PICKLE CHIPS",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-truffle": {
+        "name": "TRUFFLE",
+        "desc": "",
+        "price": "$5",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-loaded": {
+        "name": "LOADED",
+        "desc": "",
+        "price": "$7",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-sauces": {
+        "name": "SAUCES",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-kidsbox": {
+        "name": "KIDS MEAL BOX",
+        "desc": "",
+        "price": "$18.25",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-caesar": {
+        "name": "ULLRHOF CAESAR",
+        "desc": "",
+        "price": "$16",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-winter": {
+        "name": "WINTER GREENS",
+        "desc": "",
+        "price": "$16",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-protein": {
+        "name": "+ PROTEIN",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": [
+          {
+            "name": "Grilled chicken",
+            "price": "+$8"
+          },
+          {
+            "name": "Grilled mahi mahi",
+            "price": "+$11"
+          }
+        ]
+      },
+      "uh-greenchili": {
+        "name": "PORK GREEN CHILI",
+        "desc": "",
+        "price": "$14",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-beefchili": {
+        "name": "BEEF & BEAN CHILI",
+        "desc": "",
+        "price": "$14",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-veggie": {
+        "name": "ROTATING VEGGIE",
+        "desc": "",
+        "price": "$14",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-shakes": {
+        "name": "AVALANCHE SHAKES",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "uh-cookies": {
+        "name": "COOKIES",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-chicago": {
+        "name": "CHICAGO-STYLE JUMBO CHAR DOG",
+        "desc": "",
+        "price": "$15",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-brat": {
+        "name": "SHEBOYGAN BRATWURST",
+        "desc": "",
+        "price": "$15",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-apple": {
+        "name": "CHICKEN APPLE SAUSAGE",
+        "desc": "",
+        "price": "$15",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-minidogs": {
+        "name": "BOX OF MINI DOGS",
+        "desc": "",
+        "price": "$15",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-chips": {
+        "name": "CHICAGO STYLE VINEGAR CHIPS",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-doughnuts": {
+        "name": "HOT! DOUGHNUTS",
+        "desc": "",
+        "price": "$10",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-beer": {
+        "name": "CANNED BEER",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-cider": {
+        "name": "HARD CIDER",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-seltzer": {
+        "name": "HARD SELTZER",
+        "desc": "",
+        "price": "$14",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-draft": {
+        "name": "DRAFT BEER",
+        "desc": "",
+        "price": "$9",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-soda": {
+        "name": "CANNED SODA",
+        "desc": "",
+        "price": "$5",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "ug-na": {
+        "name": "N/A BEVERAGE",
+        "desc": "",
+        "price": "$6.75",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-single": {
+        "name": "ESPRESSO SINGLE",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-double": {
+        "name": "ESPRESSO DOUBLE",
+        "desc": "",
+        "price": "$6.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-americano": {
+        "name": "AMERICANO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-macchiato": {
+        "name": "MACCHIATO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-cortado": {
+        "name": "CORTADO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-flatwhite": {
+        "name": "FLAT WHITE",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-cappuccino": {
+        "name": "CAPPUCCINO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-latte": {
+        "name": "LATTE",
+        "desc": "",
+        "price": "$8.00",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-specialty": {
+        "name": "SPECIALTY LATTE",
+        "desc": "",
+        "price": "$8.00",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-chai": {
+        "name": "CHAI LATTE",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-mocha": {
+        "name": "MOCHA",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-tea": {
+        "name": "HOT TEA",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-cocoa": {
+        "name": "HOT COCOA",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-juice": {
+        "name": "FRESH JUICE",
+        "desc": "",
+        "price": "$10.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-hot": {
+        "name": "HOT COFFEE",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-iced": {
+        "name": "ICED COFFEE",
+        "desc": "",
+        "price": "$5.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-freddo": {
+        "name": "ULLR FREDDO",
+        "desc": "",
+        "price": "$8.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "um-cooler": {
+        "name": "ULLR COOLER",
+        "desc": "",
+        "price": "+$6.00",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      }
+    },
+    "wok": {
+      "price": "",
+      "closed": false,
+      "closedText": "",
+      "slots": [],
+      "pool": []
+    },
+    "closed": {
+      "msg": "KITCHEN OPENS AT 11AM"
+    }
   }
 }
