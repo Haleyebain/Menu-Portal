@@ -133,6 +133,11 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 
 /* ---------- the board itself: 1920 × 1080, Optima titles and footers are part of the locked art ---------- */
 @font-face{font-family:"DM Avenir";src:url(assets/fonts/avenir-book.ttf) format("truetype");font-weight:400;font-display:block}
+/* Ullrhof prices: Neue Kabel once its files are added; Jost (open source, very close) until then */
+@font-face{font-family:"Neue Kabel";src:url(assets/fonts/neue-kabel-extrabold.otf) format("opentype");font-weight:800;font-display:block}
+@font-face{font-family:"Neue Kabel";src:url(assets/fonts/neue-kabel-light.otf) format("opentype");font-weight:300;font-display:block}
+@font-face{font-family:"Jost";src:url(assets/fonts/jost-800.ttf) format("truetype");font-weight:800;font-display:block}
+@font-face{font-family:"Jost";src:url(assets/fonts/jost-300.ttf) format("truetype");font-weight:300;font-display:block}
 @font-face{font-family:"DM Avenir";src:url(assets/fonts/avenir-medium.ttf) format("truetype");font-weight:500;font-display:block}
 .st{position:relative;width:1920px;height:1080px;overflow:hidden;background:#720808;color:#fff;font-family:"DM Avenir";-webkit-font-smoothing:antialiased}
 .st .art{position:absolute;left:0;top:0;width:1920px;height:1080px;display:block}
@@ -148,6 +153,8 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 .st .bdg{position:absolute;width:113px;height:40px;display:block}
 .st .cmsg{position:absolute;left:720px;width:480px;text-align:center;white-space:pre-line;text-wrap:balance;color:#F0DD90;font-weight:500;letter-spacing:.01em}
 .st .cmsg2{position:absolute;white-space:pre;color:#F0DD90;font-weight:500;letter-spacing:.056em;line-height:1}
+.st .uhs{position:absolute}
+.st .uhp{position:absolute;white-space:pre;letter-spacing:0}
 .st .hp{position:absolute;left:0;right:0;text-align:center;color:#F0DD90;line-height:1;font-weight:500;letter-spacing:.01em}
 </style>
 </head>
@@ -189,6 +196,8 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 const PROPS = [
   { id: "sundeck", name: "Sundeck", art: "assets/digital/sundeck/", boards: ["pizza", "wok", "soup", "grill1", "grill2", "grill3"],
     closed: ["closedA", "closedD"] },   /* the Closed tab: shown together, exported only when picked */
+  { id: "ullrhof", name: "Ullrhof", art: "assets/digital/ullrhof/", boards: ["uh-left", "uh-mid", "uh-right", "uh-grill", "uh-market"],
+    closed: ["uhClosedL", "uhClosedM", "uhClosedR"] },
 ];
 const ART_V = "?v=20261127";
 const GOLD = "#F0DD90";
@@ -197,9 +206,13 @@ const GOLD = "#F0DD90";
    nd name baseline to first description baseline · gap last baseline to next item's cap top ·
    optP pitch of option lines (SIDE / BASKET) · addNd pitch of small add-on lines (Add Chili) */
 const BOARDS = {
-  closedA: { name: "Closed (logo)", file: "Sundeck_Closed_Logo", art: "closed-logo.png", kind: "closed" },
+  /* Ullrhof closed screens, left / middle / right; the middle one carries the message, yellow Neue Kabel caps (Jost until added) */
+  uhClosedL: { name: "Closed (left)", file: "Ullrhof_Closed_Left", art: "closed-left.png", kind: "closed", desc: "Plain blue screen. Nothing to edit." },
+  uhClosedM: { name: "Closed (middle)", file: "Ullrhof_Closed_Middle", art: "closed-message.png", kind: "closed", msg: { uh: true, full: true, x: 189, base: 750, cap: 56, color: "#fed140", maxW: 1230 }, ph: "e.g. KITCHEN OPENS AT 11AM", where: "under the Ullrhof logo" },
+  uhClosedR: { name: "Closed (right)", file: "Ullrhof_Closed_Right", art: "closed-right.png", kind: "closed", desc: "The rest of the Ullr artwork. Nothing to edit." },
+  closedA: { name: "Closed (logo)", file: "Sundeck_Closed_Logo", art: "closed-logo.png", kind: "closed", desc: "The Sundeck logo on its own. Nothing to edit." },
   /* message screen: gold Avenir Medium caps centred under the rule, baseline 857, as in the design */
-  closedD: { name: "Closed (message)", file: "Sundeck_Closed_Message", art: "closed-msg.png", kind: "closed", msg: { base: 857, S: 109, maxW: 1700, minS: 56 } },
+  closedD: { name: "Closed (message)", file: "Sundeck_Closed_Message", art: "closed-msg.png", kind: "closed", msg: { base: 857, S: 109, maxW: 1700, minS: 56 }, ph: "e.g. HOT FOOD SERVED AT 11AM", where: "under the logo" },
   pizza:  { name: "Pizza", file: "Sundeck_Pizza", art: "pizza.png", kind: "rows", S: 56,
             /* rowCaps: where the rows sit when 3, 2 or 1 of them have something showing, so a hidden row closes up */
             rowCaps: { 3: [495, 675, 828], 2: [495, 764], 1: [620] },
@@ -218,6 +231,65 @@ const BOARDS = {
   grill3: { name: "Grill 3", file: "Sundeck_Grill_3", art: "grill.png", S: 51, nameP: 60, ds: 32, dl: 40, nd: 44, gap: 60.5, optP: 65, addNd: 43.5, bottom: 960,
             cap0: [369, 369], cols: [{ x: 100, w: 1030, items: ["g3-tenders", "g3-grilled", "g3-triple", "g3-daily"] }, { x: 1168, w: 720, items: ["g3-wagyu", "g3-kids", "g3-dip"] }] },
 };
+/* Ullrhof, Ullrgrill and Ullrmarket boards. Names and descriptions stay exactly as designed: each dish is
+   cut from the design (the -src image, prices removed) and stacked in its column, so hiding one slides the
+   dishes below it up. Prices are live text on the design's baseline, in Neue Kabel when its files are in
+   assets/fonts, Jost until then. Positions are pixels on the 1920 × 1080 board. */
+Object.assign(BOARDS, {"uh-left":{"name":"Sandwiches (left)","file":"Ullrhof_Sandwiches_Left","kind":"slices","bg":"uh-left-bg.png","src":"uh-left-src.png","cols":[{"label":"Smashburgers","x0":95,"x1":925,"blocks":[{"y0":50,"y1":120},{"y0":166,"y1":388,"id":"uh-classic","price":{"x":782,"base":216,"cap":42,"color":"#d9d9d9"}},{"y0":405,"y1":595,"id":"uh-combo","price":{"x":778,"base":485,"cap":44,"color":"#264a5d"}},{"y0":622,"y1":782,"id":"uh-freefall","price":{"x":782,"base":673,"cap":42,"color":"#d9d9d9"}},{"y0":836,"y1":1040,"id":"uh-longshot","price":{"x":782,"base":887,"cap":44,"color":"#d9d9d9"}}],"items":["uh-classic","uh-combo","uh-freefall","uh-longshot"]},{"label":"Sandwiches","x0":1015,"x1":1780,"blocks":[{"y0":50,"y1":120},{"y0":166,"y1":326,"id":"uh-sheer","price":{"x":1641,"base":217,"cap":43,"color":"#d9d9d9"}},{"y0":354,"y1":512,"id":"uh-sneaky","price":{"x":1641,"base":405,"cap":43,"color":"#d9d9d9"}},{"y0":543,"y1":702,"id":"uh-jack","price":{"x":1641,"base":594,"cap":43,"color":"#d9d9d9"}},{"y0":745,"y1":851,"id":"uh-kidsgc","price":{"x":1641,"base":796,"cap":44,"color":"#d9d9d9"}},{"y0":874,"y1":1040,"id":"uh-swaps"}],"items":["uh-sheer","uh-sneaky","uh-jack","uh-kidsgc","uh-swaps"]}],"fixed":[]},"uh-mid":{"name":"Sides (middle)","file":"Ullrhof_Sides_Middle","kind":"slices","bg":"uh-mid-bg.png","src":"uh-mid-src.png","cols":[{"label":"Sides & snacks","x0":100,"x1":925,"blocks":[{"y0":54,"y1":124},{"y0":168,"y1":284,"id":"uh-tendies","price":{"x":786,"base":220,"cap":44,"color":"#d9d9d9"}},{"y0":303,"y1":510,"id":"uh-maxpark","price":{"x":786,"base":394,"cap":44,"color":"#264a5d"}},{"y0":543,"y1":600,"id":"uh-fries","price":{"x":786,"base":594,"cap":44,"color":"#d9d9d9"}},{"y0":628,"y1":685,"id":"uh-sweetfries","price":{"x":786,"base":679,"cap":44,"color":"#d9d9d9"}},{"y0":713,"y1":770,"id":"uh-curds","price":{"x":786,"base":764,"cap":44,"color":"#d9d9d9"}},{"y0":798,"y1":855,"id":"uh-rings","price":{"x":786,"base":849,"cap":44,"color":"#d9d9d9"}},{"y0":883,"y1":940,"id":"uh-shishitos","price":{"x":786,"base":934,"cap":44,"color":"#d9d9d9"}},{"y0":968,"y1":1025,"id":"uh-pickles","price":{"x":786,"base":1019,"cap":44,"color":"#d9d9d9"}}],"items":["uh-tendies","uh-maxpark","uh-fries","uh-sweetfries","uh-curds","uh-rings","uh-shishitos","uh-pickles"]},{"label":"Side add-ons","x0":1005,"x1":1615,"blocks":[{"y0":54,"y1":124},{"y0":167,"y1":281,"id":"uh-truffle","price":{"x":1529,"base":219,"cap":43,"color":"#d9d9d9"}},{"y0":305,"y1":465,"id":"uh-loaded","price":{"x":1529,"base":356,"cap":42,"color":"#d9d9d9"}},{"y0":502,"y1":621,"id":"uh-sauces"}],"items":["uh-truffle","uh-loaded","uh-sauces"]}],"fixed":[{"x":1549,"base":819,"cap":43,"color":"#d9d9d9","id":"uh-kidsbox","label":"Kids Meal Box"}]},"uh-right":{"name":"Salads & sweets (right)","file":"Ullrhof_Others_Right","kind":"slices","bg":"uh-right-bg.png","src":"uh-right-src.png","cols":[{"label":"Salads, soups & chili","x0":60,"x1":890,"blocks":[{"y0":53,"y1":124},{"y0":167,"y1":280,"id":"uh-caesar","price":{"x":786,"base":219,"cap":44,"color":"#d9d9d9"}},{"y0":307,"y1":471,"id":"uh-winter","price":{"x":786,"base":359,"cap":44,"color":"#d9d9d9"}},{"y0":499,"y1":609,"id":"uh-protein","inline":{"y0":560,"y1":609,"pieces":[{"img":[60,316]},{"x":323,"base":597,"cap":30,"color":"#d9d9d9","opt":0,"x1":382},{"img":[383,736]},{"x":742,"base":596,"cap":29,"color":"#d9d9d9","opt":1,"x1":807}]}},{"y0":670,"y1":741},{"y0":784,"y1":843,"id":"uh-greenchili","price":{"x":697,"base":835,"cap":42,"color":"#d9d9d9"}},{"y0":873,"y1":932,"id":"uh-beefchili","price":{"x":697,"base":924,"cap":42,"color":"#d9d9d9"}},{"y0":962,"y1":1021,"id":"uh-veggie","price":{"x":697,"base":1013,"cap":42,"color":"#d9d9d9"}}],"items":["uh-caesar","uh-winter","uh-protein","uh-greenchili","uh-beefchili","uh-veggie"]},{"label":"Sweets","x0":950,"x1":1880,"blocks":[{"y0":53,"y1":124},{"y0":157,"y1":323,"id":"uh-shakes","price":{"x":1799,"base":209,"cap":44,"color":"#d9d9d9"}},{"y0":373,"y1":591,"id":"uh-cookies","price":{"x":1799,"base":425,"cap":44,"color":"#d9d9d9"}},{"y0":659,"y1":1030}],"items":["uh-shakes","uh-cookies"]}],"fixed":[]},"uh-grill":{"name":"Ullrgrill","file":"Ullrgrill","kind":"slices","bg":"uh-grill-bg.png","src":"uh-grill-src.png","cols":[{"label":"Dogs & brats","x0":60,"x1":660,"blocks":[{"y0":228,"y1":284},{"y0":318,"y1":522,"id":"ug-chicago","price":{"x":578,"base":362,"cap":36,"color":"#000000"}},{"y0":549,"y1":720,"id":"ug-brat","price":{"x":578,"base":593,"cap":36,"color":"#000000"}},{"y0":752,"y1":923,"id":"ug-apple","price":{"x":578,"base":796,"cap":36,"color":"#000000"}}],"items":["ug-chicago","ug-brat","ug-apple"]},{"label":"Shareables","x0":710,"x1":1295,"blocks":[{"y0":228,"y1":284},{"y0":325,"y1":427,"id":"ug-minidogs","price":{"x":1209,"base":369,"cap":36,"color":"#000000"}},{"y0":497,"y1":688,"id":"ug-chips","price":{"x":1209,"base":541,"cap":37,"color":"#000000"}},{"y0":773,"y1":920,"id":"ug-doughnuts","price":{"x":1209,"base":817,"cap":37,"color":"#000000"}}],"items":["ug-minidogs","ug-chips","ug-doughnuts"]},{"label":"Beverages","x0":1340,"x1":1865,"blocks":[{"y0":228,"y1":284},{"y0":339,"y1":389,"id":"ug-beer","price":{"x":1726,"base":383,"cap":37,"color":"#000000"}},{"y0":440,"y1":490,"id":"ug-cider","price":{"x":1726,"base":484,"cap":37,"color":"#000000"}},{"y0":548,"y1":598,"id":"ug-seltzer","price":{"x":1726,"base":591,"cap":35,"color":"#000000"}},{"y0":655,"y1":705,"id":"ug-draft","price":{"x":1726,"base":699,"cap":37,"color":"#000000"}},{"y0":763,"y1":813,"id":"ug-soda","price":{"x":1726,"base":807,"cap":36,"color":"#000000"}},{"y0":867,"y1":921,"id":"ug-na","price":{"x":1726,"base":911,"cap":36,"color":"#000000"}}],"items":["ug-beer","ug-cider","ug-seltzer","ug-draft","ug-soda","ug-na"]}],"fixed":[]},"uh-market":{"name":"Ullrmarket","file":"Ullrmarket","kind":"slices","bg":"uh-market-bg.png","src":"uh-market-src.png","cols":[{"label":"Espresso","x0":50,"x1":655,"blocks":[{"y0":229,"y1":288},{"y0":320,"y1":370,"id":"um-single","price":{"x":516,"base":364,"cap":37,"color":"#693f23"}},{"y0":412,"y1":462,"id":"um-double","price":{"x":516,"base":456,"cap":37,"color":"#693f23"}},{"y0":504,"y1":554,"id":"um-americano","price":{"x":516,"base":548,"cap":37,"color":"#693f23"}},{"y0":596,"y1":646,"id":"um-macchiato","price":{"x":516,"base":640,"cap":37,"color":"#693f23"}},{"y0":688,"y1":738,"id":"um-cortado","price":{"x":516,"base":732,"cap":37,"color":"#693f23"}},{"y0":780,"y1":830,"id":"um-flatwhite","price":{"x":516,"base":824,"cap":37,"color":"#693f23"}},{"y0":872,"y1":922,"id":"um-cappuccino","price":{"x":516,"base":916,"cap":37,"color":"#693f23"}}],"items":["um-single","um-double","um-americano","um-macchiato","um-cortado","um-flatwhite","um-cappuccino"]},{"label":"Lattes & more","x0":710,"x1":1285,"blocks":[{"y0":229,"y1":290},{"y0":318,"y1":368,"id":"um-latte","price":{"x":1120,"base":362,"cap":37,"color":"#693f23"}},{"y0":410,"y1":460,"id":"um-specialty","price":{"x":1120,"base":454,"cap":37,"color":"#693f23"}},{"y0":502,"y1":552,"id":"um-chai","price":{"x":1120,"base":546,"cap":37,"color":"#693f23"}},{"y0":594,"y1":644,"id":"um-mocha","price":{"x":1120,"base":638,"cap":37,"color":"#693f23"}},{"y0":686,"y1":736,"id":"um-tea","price":{"x":1120,"base":730,"cap":37,"color":"#693f23"}},{"y0":778,"y1":828,"id":"um-cocoa","price":{"x":1120,"base":822,"cap":37,"color":"#693f23"}},{"y0":870,"y1":920,"id":"um-juice","price":{"x":1120,"base":914,"cap":37,"color":"#693f23"}}],"items":["um-latte","um-specialty","um-chai","um-mocha","um-tea","um-cocoa","um-juice"]},{"label":"Drip coffee","x0":1335,"x1":1870,"blocks":[{"y0":229,"y1":290},{"y0":314,"y1":364,"id":"um-hot","price":{"x":1689,"base":358,"cap":37,"color":"#693f23"}},{"y0":406,"y1":456,"id":"um-iced","price":{"x":1689,"base":450,"cap":37,"color":"#693f23"}}],"items":["um-hot","um-iced"]},{"label":"Specials","x0":1335,"x1":1862,"blocks":[{"y0":525,"y1":587},{"y0":611,"y1":773,"id":"um-freddo","price":{"x":1689,"base":655,"cap":37,"color":"#efe4d2"}},{"y0":805,"y1":928,"id":"um-cooler","price":{"x":1689,"base":849,"cap":37,"color":"#efe4d2"}}],"items":["um-freddo","um-cooler"]}],"fixed":[]}});
+const UH_FAM = "'Neue Kabel','Jost',sans-serif";
+const uhCache = {};
+/* digit height and baseline position for a weight, measured in the font actually showing */
+function uhMetrics(w) {
+  if (uhCache[w]) return uhCache[w];
+  const c = document.createElement("canvas").getContext("2d"); c.font = `${w} 100px ${UH_FAM}`;
+  const m = c.measureText("0123456789"), cap = m.actualBoundingBoxAscent / 100;
+  c.font = `${w} 100px 'Jost',sans-serif`; const jost = Math.abs(c.measureText("0123456789").width - m.width) < 0.5;   /* Neue Kabel not added yet */
+  const d = document.createElement("div"); d.style.cssText = `position:absolute;left:-9999px;top:0;visibility:hidden;white-space:nowrap;font:${w} 100px/1 ${UH_FAM}`;
+  d.innerHTML = `0<span style="display:inline-block;width:0;height:0;vertical-align:baseline"></span>`; document.body.appendChild(d);
+  const base = (d.lastChild.getBoundingClientRect().top - d.getBoundingClientRect().top) / 100; d.remove();
+  const v = { cap: cap || 0.7, base, jost };
+  if (document.fonts.status === "loaded") uhCache[w] = v;
+  return v;
+}
+/* a price at its design spot: left edge x, digits sitting on baseline base, digit height cap */
+function uhPrice(st, text, p, w, y, xAt, id, live) {
+  /* Jost's figures run wider than Neue Kabel's: a touch smaller and tighter so prices keep the design's footprint */
+  const M = uhMetrics(w), fs = p.cap / M.cap * (M.jost && !p.full ? 0.94 : 1), el = document.createElement("div");
+  el.className = "uhp"; el.textContent = text; if (live && id) el.dataset.id = id;
+  el.style.cssText = `left:${xAt}px;top:${(y - M.base * fs).toFixed(2)}px;font:${w} ${fs.toFixed(2)}px/1 ${UH_FAM};color:${p.color}${M.jost ? ";letter-spacing:-0.045em" : ""}`;
+  st.appendChild(el); return el;
+}
+function uhSlice(st, B, sx, sy, w, h, dx, dy, id, live) {
+  const el = document.createElement("div"); el.className = "uhs"; const src = P().art + B.src + ART_V;
+  el.dataset.slice = `${sx},${sy},${w},${h}`; el.dataset.src = src; if (live && id) el.dataset.id = id;
+  el.style.cssText = `left:${dx}px;top:${dy}px;width:${w}px;height:${h}px;background:url("${src}") -${sx}px -${sy}px / 1920px 1080px no-repeat`;
+  st.appendChild(el);
+}
+function layoutSlices(st, B, live) {
+  const I = S.doc.items;
+  st.innerHTML = `<img class="art" alt="" src="${P().art}${B.bg}${ART_V}">`;
+  for (const c of B.cols) {
+    const w = c.x1 - c.x0 + 1; let shift = 0;
+    c.blocks.forEach((b, k) => {
+      const it = b.id ? I[b.id] : null;
+      if (it && it.hidden) { const next = c.blocks[k + 1]; if (next) shift += next.y0 - b.y0; return; }
+      const top = b.y0 - shift, end = b.inline ? b.inline.y0 - 1 : b.y1;
+      uhSlice(st, B, c.x0, b.y0, w, end - b.y0 + 1, c.x0, top, b.id, live);
+      if (b.price && it && String(it.price || "").trim()) uhPrice(st, it.price, b.price, 800, b.price.base - shift, b.price.x, b.id, live);
+      if (b.inline) {   /* a line with prices inside it: the words after a price move with its width */
+        const L = b.inline, h = L.y1 - L.y0 + 1; let off = 0;
+        for (const pc of L.pieces) {
+          if (pc.img) { uhSlice(st, B, pc.img[0], L.y0, pc.img[1] - pc.img[0] + 1, h, pc.img[0] + off, L.y0 - shift, b.id, live); continue; }
+          const txt = String(it?.opts?.[pc.opt]?.price || "");
+          const el = uhPrice(st, txt, pc, 300, pc.base - shift, pc.x + off, b.id, live);
+          off += el.offsetWidth - (pc.x1 - pc.x + 1);
+        }
+      }
+    });
+  }
+  for (const f of B.fixed || []) { const it = I[f.id]; if (it && !it.hidden && String(it.price || "").trim()) uhPrice(st, it.price, f, 800, f.base, f.x, f.id, live); }
+  return false;
+}
 /* the tag in front of a special's name: Grill 3 SPECIAL, soup board SOUP OF THE DAY */
 const BADGES = { special: { src: "special-badge.png", w: 113, h: 40, dx: 124, dy: 0 }, sotd: { src: "sotd-badge.png", w: 257, h: 40, dx: 271, dy: -2 } };
 const ICON = {
@@ -256,10 +328,16 @@ function priceHTML(price, thin) { return price ? `<span class="sep${thin ? " thi
 /* draws one board into a .st element; returns true when something runs past its space */
 function layout(st, bid, live) {
   const B = BOARDS[bid], d = S.doc, I = d.items, tag = id => live ? ` data-id="${id}"` : "";
+  if (B.kind === "slices") return layoutSlices(st, B, live);
   if (B.kind === "closed") {
     st.innerHTML = `<img class="art" alt="" src="${P().art}${B.art}${ART_V}">`;
     const msg = B.msg && String((d.closed && d.closed.msg) || "").trim().replace(/\s*\n\s*/g, " ");
     if (!msg) return false;
+    if (B.msg.uh) {   /* left aligned on the design's baseline, sized by digit/cap height like the Ullrhof prices; shrinks before the artwork */
+      const el = uhPrice(st, msg, B.msg, 800, B.msg.base, B.msg.x, "closed-msg", live), w = el.offsetWidth;
+      if (w > B.msg.maxW) { const fs = parseFloat(el.style.fontSize) * B.msg.maxW / w, M = uhMetrics(800); el.style.fontSize = fs.toFixed(2) + "px"; el.style.top = (B.msg.base - M.base * fs).toFixed(2) + "px"; }
+      return false;
+    }
     const el = document.createElement("div"); el.className = "cmsg2"; el.textContent = msg; if (live) el.dataset.id = "closed-msg"; st.appendChild(el);
     const ink = () => { const r = document.createRange(); r.selectNodeContents(el); const a = r.getBoundingClientRect(), z = st.getBoundingClientRect().width / 1920 || 1; return a.width / z; };
     let fs = B.msg.S;   /* same size as the design; smaller for a longer line */
@@ -433,14 +511,17 @@ function renderEditor() {
     return `<button class="tab" role="tab" aria-selected="${b === S.board}" data-act="tab" data-b="${b}"><b>${esc(BOARDS[b].name)}</b><small>${sub}</small></button>`;
   }).join("") + ((p.closed || []).length ? `<button class="tab" role="tab" aria-selected="${BOARDS[S.board].kind === "closed"}" data-act="tab" data-b="${p.closed[0]}"><b>Closed</b><small>${p.closed.length} screens</small></button>` : "");
   let body = `<div class="banner" id="overBanner"${S.over ? "" : " hidden"}>Text on this board runs past its space. Shorten the special, or hide an item.</div>`;
-  body += `<p class="hint" style="margin:0">${S.canPrice ? "You can show or hide items, move dishes between columns, edit specials, set prices and change the Wok lineup." : "You can show or hide items, move dishes between columns, edit specials and change the Wok lineup. Prices are set by F&amp;B leadership."} Changes save automatically. When you’re done, click Export &amp; Send: the six boards download and a new email opens in your company Outlook.</p>`;
+  if (!p.boards.includes("wok")) body += `<p class="hint" style="margin:0">${S.canPrice ? "You can show or hide items and set prices." : "You can show or hide items. Prices are set by F&amp;B leadership."} Hiding a dish slides the ones below it up. Changes save automatically. When you’re done, click Export to download the boards, or Export &amp; Send to download them and open a new email in your company Outlook.</p>`;
+  else body += `<p class="hint" style="margin:0">${S.canPrice ? "You can show or hide items, move dishes between columns, edit specials, set prices and change the Wok lineup." : "You can show or hide items, move dishes between columns, edit specials and change the Wok lineup. Prices are set by F&amp;B leadership."} Changes save automatically. When you’re done, click Export &amp; Send: the six boards download and a new email opens in your company Outlook.</p>`;
   if (BOARDS[S.board].kind === "closed") {
     const shows = b => S.board === b ? `<span class="hint">Showing in the preview</span>` : `<button class="btn" data-act="tab" data-b="${b}">Preview</button>`;
-    body += `<section class="card"><div class="card-h"><b>Logo screen</b>${shows("closedA")}</div><div class="card-b"><p class="hint" style="margin:0">The Sundeck logo on its own. Nothing to edit.</p></div></section>`;
-    body += `<section class="card"><div class="card-h"><b>Message screen</b>${shows("closedD")}</div><div class="card-b">
-      <label style="display:grid;gap:4px"><span><b>Message under the logo</b> <span class="hint">One line, in capitals on the screen. Longer messages print a little smaller.</span></span>
-      <textarea rows="1" data-k="closed.msg" maxlength="60" placeholder="e.g. HOT FOOD SERVED AT 11AM" aria-label="Message on the closed screen"${S.canWrite ? "" : " readonly"} style="width:100%;border:1px solid var(--line-2);border-radius:5px;padding:6px 8px;resize:none;overflow:hidden;font:inherit;text-transform:uppercase">${esc(d.closed?.msg || "")}</textarea></label>
-      <p class="hint" style="margin:0">Closed screens download from Export when you tick them. Export &amp; Send still sends the six menu boards.</p></div></section>`;
+    for (const b of p.closed) {
+      const CB = BOARDS[b];
+      body += `<section class="card"><div class="card-h"><b>${esc(CB.name.replace(/^Closed \((.*)\)$/, (m, x) => x[0].toUpperCase() + x.slice(1) + " screen"))}</b>${shows(b)}</div><div class="card-b">${CB.msg ? `
+      <label style="display:grid;gap:4px"><span><b>Message ${esc(CB.where || "")}</b> <span class="hint">One line, in capitals on the screen. Longer messages print a little smaller.</span></span>
+      <textarea rows="1" data-k="closed.msg" maxlength="60" placeholder="${esc(CB.ph || "")}" aria-label="Message on the closed screen"${S.canWrite ? "" : " readonly"} style="width:100%;border:1px solid var(--line-2);border-radius:5px;padding:6px 8px;resize:none;overflow:hidden;font:inherit;text-transform:uppercase">${esc(d.closed?.msg || "")}</textarea></label>` : `<p class="hint" style="margin:0">${esc(CB.desc || "Nothing to edit.")}</p>`}</div></section>`;
+    }
+    body += `<p class="hint" style="margin:0">Closed screens download from Export when you tick them. Export &amp; Send still sends the menu boards only.</p>`;
   } else if (S.board === "wok") {
     body += `<section class="card"><div class="card-h"><b>Wok station</b></div><div class="card-b">
       <label class="switch"><input type="checkbox" data-act="closed"${d.wok.closed ? " checked" : ""}${S.canWrite ? "" : " disabled"}> <span><b>Wok closed</b><br><span class="hint">Shows the Sundeck closed screen (Grill and Pizza arrows) instead of the menu.</span></span></label>
@@ -459,7 +540,7 @@ function renderEditor() {
     if (B.rows) body += B.rows.map((r, i) => `<section class="card"><div class="card-h"><b>${i ? "Second row" : "Top row"}</b></div><div class="card-b">${r.items.filter(id => d.items[id]).map(id => rowHTML(id)).join("")}</div></section>`).join("");
     else {
       const mv = MOVABLE.includes(S.board) && S.canWrite;
-      body += colsOf(S.board).map((ids, ci) => `<section class="card"><div class="card-h"><b>${["Left column", "Right column", "Not on the board"][ci]}</b>${mv && ci === 0 ? "<small>Drag the dots to move a dish, or use the arrows to send it across</small>" : ci === 2 ? "<small>Drag a dish onto a column to add it to the board</small>" : ""}</div>
+      body += colsOf(S.board).map((ids, ci) => `<section class="card"><div class="card-h"><b>${esc(B.cols[ci]?.label || ["Left column", "Right column", "Not on the board"][ci])}</b>${mv && ci === 0 ? "<small>Drag the dots to move a dish, or use the arrows to send it across</small>" : ci === 2 ? "<small>Drag a dish onto a column to add it to the board</small>" : ""}</div>
         <div class="card-b colbox" data-colbox="${ci}">${ids.map(id => rowHTML(id, ci)).join("") || `<div class="empty-col">${ci === 2 ? "Nothing waiting. Drag a dish here to take it off the board." : "No dishes here. Drag one in."}</div>`}</div></section>`).join("");
       for (const f of B.fixed || []) {
         const it = d.items[f.id]; if (!it) continue;
@@ -479,7 +560,7 @@ ed.addEventListener("input", e => {
   const t = e.target; if (!t.dataset.k || !S.canWrite) return;
   if (t.tagName === "TEXTAREA") fitTA(t);
   let v = t.value;
-  if (t.dataset.k === "closed.msg") { v = v.toUpperCase().replace(/\n/g, " "); if (S.board !== "closedD") { S.board = "closedD"; setPath(S.doc, t.dataset.k, v); changed(false); renderPreview(); return; } }
+  if (t.dataset.k === "closed.msg") { v = v.toUpperCase().replace(/\n/g, " "); const mb = (P().closed || []).find(b => BOARDS[b].msg); if (mb && S.board !== mb) { S.board = mb; setPath(S.doc, t.dataset.k, v); changed(false); renderPreview(); return; } }
   setPath(S.doc, t.dataset.k, v); changed(false);
 });
 ed.addEventListener("change", e => {
@@ -494,7 +575,7 @@ function swapCards(a, b) {
 }
 ed.addEventListener("click", e => {
   const b = e.target.closest("[data-act]");
-  if (b && b.dataset.act === "tab") { S.board = b.dataset.b; S.picked = null; try { localStorage.setItem("dm.board", S.board); } catch (er) {} ed.scrollTop = 0; renderEditor(); renderPreview(); return; }
+  if (b && b.dataset.act === "tab") { S.board = b.dataset.b; S.picked = null; try { localStorage.setItem("dm.board", S.board); localStorage.setItem("dm.board." + S.prop, S.board); } catch (er) {} ed.scrollTop = 0; renderEditor(); renderPreview(); return; }
   if (b && b.dataset.act === "hide" && S.canWrite) { const it = items()[b.dataset.id]; it.hidden = !it.hidden; changed(true); return; }
   /* tap to swap, for touch screens */
   const c = e.target.closest(".dcard");
@@ -631,6 +712,7 @@ function normalize(doc) {
 }
 function editingFocused() { const a = document.activeElement; return a && ed.contains(a) && /INPUT|TEXTAREA/.test(a.tagName); }
 function onSnapshot(snap) {
+  S.lastSnap = snap;
   const d = snap.docs.find(x => x.id === S.prop); const data = d ? d.data() : null;
   if (!S.doc) { S.server = data; S.serverAt = data?.updatedAt || 0; S.doc = normalize(clone(data)); renderEditor(); renderPreview(); setStatus("ok", data ? "Up to date" : "Original design"); return; }
   if (!data || (data.updatedAt || 0) <= S.serverAt) return;
@@ -658,6 +740,10 @@ async function boardPNG(bid) {
     const r = im.getBoundingClientRect(), img = await loadImg(im.getAttribute("src"));
     ctx.drawImage(img, r.left - R.left, r.top - R.top, r.width, r.height);
   }
+  for (const el of st.querySelectorAll("[data-slice]")) {   /* Ullrhof dishes cut from the design */
+    const [sx, sy, w, h] = el.dataset.slice.split(",").map(Number), r = el.getBoundingClientRect(), img = await loadImg(el.dataset.src);
+    ctx.drawImage(img, sx, sy, w, h, r.left - R.left, r.top - R.top, w, h);
+  }
   for (const bar of st.querySelectorAll("[data-bar]")) {
     const r = bar.getBoundingClientRect(); ctx.fillStyle = getComputedStyle(bar).backgroundColor;
     ctx.fillRect(r.left - R.left, r.top - R.top, r.width, r.height);
@@ -666,20 +752,20 @@ async function boardPNG(bid) {
   let node;
   while ((node = walker.nextNode())) {
     const txt = node.nodeValue; if (!txt.trim()) continue;
-    const cs = getComputedStyle(node.parentElement), w = parseInt(cs.fontWeight, 10), fs = parseFloat(cs.fontSize);
-    if (ratio[w] == null) {   /* where the baseline sits inside a glyph box for this face */
-      const p = document.createElement("div"); p.style.cssText = `position:absolute;left:0;top:0;font:${w} 100px/1 "DM Avenir";white-space:nowrap`;
+    const cs = getComputedStyle(node.parentElement), w = parseInt(cs.fontWeight, 10), fs = parseFloat(cs.fontSize), fam = cs.fontFamily, fk = fam + "|" + w;
+    if (ratio[fk] == null) {   /* where the baseline sits inside a glyph box for this face */
+      const p = document.createElement("div"); p.style.cssText = `position:absolute;left:0;top:0;font:${w} 100px/1 ${fam};white-space:nowrap`;
       p.innerHTML = `<span>Hxg</span><span style="display:inline-block;width:0;height:0;vertical-align:baseline"></span>`; st.appendChild(p);
       const rr = document.createRange(); rr.selectNodeContents(p.firstChild); const b = rr.getBoundingClientRect();
-      ratio[w] = (p.lastChild.getBoundingClientRect().bottom - b.top) / b.height; p.remove();
+      ratio[fk] = (p.lastChild.getBoundingClientRect().bottom - b.top) / b.height; p.remove();
     }
-    ctx.font = `${w} ${fs}px "DM Avenir"`; ctx.fillStyle = cs.color; ctx.textBaseline = "alphabetic";
+    ctx.font = `${w} ${fs}px ${fam}`; ctx.fillStyle = cs.color; ctx.textBaseline = "alphabetic";
     let off = 0;
     for (const ch of [...txt]) {
       if (ch.trim()) {
         range.setStart(node, off); range.setEnd(node, off + ch.length);
         const r = range.getClientRects()[0];
-        if (r && r.width) ctx.fillText(ch, r.left - R.left, r.top - R.top + ratio[w] * r.height);
+        if (r && r.width) ctx.fillText(ch, r.left - R.left, r.top - R.top + ratio[fk] * r.height);
       }
       off += ch.length;
     }
@@ -700,11 +786,12 @@ function emailLink(files) {
   const date = `${now.getMonth() + 1}/${now.getDate()}/${String(now.getFullYear()).slice(2)}`;
   const all = P().boards.flatMap(boardItems);
   const hidden = all.filter(id => I[id]?.hidden).map(id => I[id].name.replace(/\s*\n\s*/g, " "));
-  const specials = colsOf("grill3").flat().filter(id => I[id].special && !I[id].hidden).map(id => `${I[id].name.replace(/\s*\n\s*/g, " ")}${I[id].price ? " " + I[id].price : ""}`);
+  const has = b => P().boards.includes(b);
+  const specials = !has("grill3") ? [] : colsOf("grill3").flat().filter(id => I[id].special && !I[id].hidden).map(id => `${I[id].name.replace(/\s*\n\s*/g, " ")}${I[id].price ? " " + I[id].price : ""}`);
   const lines = [
     `Updated ${P().name} menu boards for ${date}.`, "",
-    `Wok: ${d.wok.closed ? "closed screen" + (d.wok.closedText && d.wok.closedText.trim() ? ` (${d.wok.closedText.trim().replace(/\s*\n\s*/g, " ")})` : "") : d.wok.slots.filter(id => !I[id].hidden).map(id => I[id].name.replace(/\s*\n\s*/g, " ")).join(", ")}`,
-    `Grill 3 specials: ${specials.join(", ") || "none showing"}`,
+    ...(has("wok") ? [`Wok: ${d.wok.closed ? "closed screen" + (d.wok.closedText && d.wok.closedText.trim() ? ` (${d.wok.closedText.trim().replace(/\s*\n\s*/g, " ")})` : "") : d.wok.slots.filter(id => !I[id].hidden).map(id => I[id].name.replace(/\s*\n\s*/g, " ")).join(", ")}`] : []),
+    ...(has("grill3") ? [`Grill 3 specials: ${specials.join(", ") || "none showing"}`] : []),
     ...(P().boards.includes("soup") ? [`Soups of the day: ${boardItems("soup").filter(id => I[id]?.badge === "sotd" && !I[id].hidden).map(id => I[id].name.replace(/\s*\n\s*/g, " ")).join(", ") || "none showing"}`] : []),
     `Hidden today: ${hidden.join(", ") || "nothing"}`,
   ];
@@ -774,6 +861,23 @@ $("#exportBtn").addEventListener("click", async () => {
   exporting = false; $("#exportBtn").disabled = xBtn.disabled = false;
 });
 
+/* ================= restaurants ================= */
+const ownsBoard = b => P().boards.includes(b) || (P().closed || []).includes(b);
+function firstBoard() {
+  let b = null; try { b = localStorage.getItem("dm.board." + S.prop) || localStorage.getItem("dm.board"); } catch (e) {}
+  return b && BOARDS[b] && ownsBoard(b) ? b : P().boards[0];
+}
+$("#propSel").addEventListener("change", async e => {
+  const id = e.target.value; if (id === S.prop || !S.seeds) return;
+  if (S.dirty) await save();
+  S.prop = id; S.seed = S.seeds[id]; S.picked = null;
+  try { localStorage.setItem("dm.prop", id); } catch (er) {}
+  const doc = S.lastSnap ? S.lastSnap.docs.find(x => x.id === id) : null, data = doc ? doc.data() : null;
+  S.server = data; S.serverAt = data?.updatedAt || 0; S.doc = normalize(clone(data));
+  S.board = firstBoard(); ed.scrollTop = 0;
+  renderEditor(); renderPreview(); setStatus("ok", data ? "Up to date" : "Original design");
+});
+
 /* ================= start ================= */
 async function boot() {
   const who = await PORTAL.gate("digital-menus");
@@ -784,12 +888,13 @@ async function boot() {
   for (let i = PROPS.length - 1; i >= 0; i--) if (ok && !ok.has(PROPS[i].id)) PROPS.splice(i, 1);
   if (!PROPS.length) { ed.innerHTML = `<div class="empty">Your access code doesn’t cover a restaurant with digital boards yet.</div>`; setStatus("err", "No restaurants"); return; }
   S.prop = PROPS[0].id;
-  $("#propSel").innerHTML = PROPS.map(p => `<option value="${p.id}">${esc(p.name)}</option>`).join("");
-  try { const b = localStorage.getItem("dm.board"); if (BOARDS[b]) S.board = b; } catch (e) {}
+  try { const pp = localStorage.getItem("dm.prop"); if (PROPS.some(p => p.id === pp)) S.prop = pp; } catch (e) {}
+  $("#propSel").innerHTML = PROPS.map(p => `<option value="${p.id}"${p.id === S.prop ? " selected" : ""}>${esc(p.name)}</option>`).join("");
+  S.board = firstBoard();
   let seeds;
   try { seeds = await (await fetch("data/digital-seed.json", { cache: "no-store" })).json(); }
   catch (e) { ed.innerHTML = `<div class="empty">The boards didn’t load. Reload the page.</div>`; return; }
-  S.seed = seeds[S.prop];
+  S.seeds = seeds; S.seed = seeds[S.prop];
   await Promise.all([document.fonts.load('500 51px "DM Avenir"'), document.fonts.load('400 32px "DM Avenir"')]);
   S.db = PORTAL.db("digital-menus");
   S.db.collection("menus").onSnapshot(onSnapshot, () => setStatus("err", "Connection lost. Reload the page."));
