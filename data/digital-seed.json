@@ -514,7 +514,7 @@
       },
       "sd-refreshers": {
         "name": "REFRESHERS",
-        "desc": "",
+        "desc": "Mango | Strawberry\nHibiscus Strawberry | Peach",
         "price": "$8",
         "special": false,
         "hidden": false,
@@ -522,7 +522,7 @@
       },
       "sd-freddo": {
         "name": "ULLR FREDDO",
-        "desc": "",
+        "desc": "Hot or Iced Americano,\nSpiced Cold Foam",
         "price": "$8.50",
         "special": false,
         "hidden": false,
@@ -530,7 +530,7 @@
       },
       "sd-sarti": {
         "name": "SARTI SPRITZ",
-        "desc": "",
+        "desc": "Sarti Rosa Aperitivo, Prosecco, Fever-Tree Club Soda, Orange",
         "price": "",
         "special": false,
         "hidden": false,
@@ -538,7 +538,7 @@
       },
       "sd-aperol": {
         "name": "APEROL SPRITZ",
-        "desc": "",
+        "desc": "Aperol, Prosecco, Fever-Tree Club Soda, Orange",
         "price": "",
         "special": false,
         "hidden": false,
@@ -546,7 +546,7 @@
       },
       "sd-hugo": {
         "name": "ST-GERMAIN HUGO SPRITZ",
-        "desc": "",
+        "desc": "St-Germain, Prosecco, Fever-Tree Club Soda, Lime, Mint",
         "price": "",
         "special": false,
         "hidden": false,
@@ -554,7 +554,7 @@
       },
       "sd-cocoa": {
         "name": "ULLR NORDIC HOT COCOA",
-        "desc": "",
+        "desc": "Ullr Schnapps, Hot Chocolate, Whipped Cream",
         "price": "",
         "special": false,
         "hidden": false,
@@ -562,7 +562,7 @@
       },
       "sd-irish": {
         "name": "IRISH APRÈS",
-        "desc": "",
+        "desc": "Baileys Irish Cream, Hot Chocolate, Whipped Cream",
         "price": "",
         "special": false,
         "hidden": false,
@@ -570,7 +570,7 @@
       },
       "sd-alpen": {
         "name": "ALPEN GLOW",
-        "desc": "",
+        "desc": "Grand Marnier, Hennessy V.S.O.P. Privilège, Hot Chocolate",
         "price": "",
         "special": false,
         "hidden": false,
@@ -621,7 +621,7 @@
     "items": {
       "uh-classic": {
         "name": "ULLRHOF CLASSIC DOUBLE*",
-        "desc": "",
+        "desc": "Double patty, double American cheese,\nbacon, kosher pickle slice, LTO, special sauce",
         "price": "$24",
         "special": false,
         "hidden": false,
@@ -629,7 +629,7 @@
       },
       "uh-combo": {
         "name": "ULLR COMBO*",
-        "desc": "",
+        "desc": "Ullrhof classic double, fries, vanilla or\nchocolate shake, or fountain drink",
         "price": "$29",
         "special": false,
         "hidden": false,
@@ -637,7 +637,7 @@
       },
       "uh-freefall": {
         "name": "FREEFALL DOUBLE*",
-        "desc": "",
+        "desc": "Double patty, double pepperjack cheese\ngriddled onion, Pueblo pork green chile",
         "price": "$24",
         "special": false,
         "hidden": false,
@@ -645,7 +645,7 @@
       },
       "uh-longshot": {
         "name": "LONG SHOT*",
-        "desc": "",
+        "desc": "Double patty, beef short rib, Brunson bacon, all\nfour cheeses, onion rings, fried pickle chips,\nspecial sauce (meant for sharing)",
         "price": "$38",
         "special": false,
         "hidden": false,
@@ -653,7 +653,7 @@
       },
       "uh-sheer": {
         "name": "SHEER BLISS*",
-        "desc": "",
+        "desc": "Blackened mahi mahi, mango habenero\nsalsa, coconut slaw",
         "price": "$23",
         "special": false,
         "hidden": false,
@@ -661,7 +661,7 @@
       },
       "uh-sneaky": {
         "name": "SNEAKY'S",
-        "desc": "",
+        "desc": "Portobello burger, basil mayo, arugula,\nfontina cheese, grilled veggies",
         "price": "$23",
         "special": false,
         "hidden": false,
@@ -669,7 +669,7 @@
       },
       "uh-jack": {
         "name": "JACK OF HEARTS",
-        "desc": "",
+        "desc": "Grilled or fried chicken breast, LTO, Brunson\nbacon, pepperjack cheese, ranchocado sauce",
         "price": "$23",
         "special": false,
         "hidden": false,
@@ -677,7 +677,7 @@
       },
       "uh-kidsgc": {
         "name": "KIDS GRILLED CHEESE",
-        "desc": "",
+        "desc": "Texas toast",
         "price": "$10",
         "special": false,
         "hidden": false,
@@ -685,7 +685,7 @@
       },
       "uh-swaps": {
         "name": "FRESH SWAPS (yellow box)",
-        "desc": "",
+        "desc": "Make it a veggie patty or a lettuce bun!",
         "price": "",
         "special": false,
         "hidden": false,
@@ -693,7 +693,7 @@
       },
       "uh-tendies": {
         "name": "TENDIES & FRIES",
-        "desc": "",
+        "desc": "Tossed in Ullr-Q sauce or plain",
         "price": "$19",
         "special": false,
         "hidden": false,
@@ -701,7 +701,7 @@
       },
       "uh-maxpark": {
         "name": "MAX PARK",
-        "desc": "",
+        "desc": "Popcorn chicken and waffle skyscraper,\nhot local honey, scallions",
         "price": "$18",
         "special": false,
         "hidden": false,
@@ -757,7 +757,7 @@
       },
       "uh-truffle": {
         "name": "TRUFFLE",
-        "desc": "",
+        "desc": "Truffle aioli & parmesan",
         "price": "$5",
         "special": false,
         "hidden": false,
@@ -765,7 +765,7 @@
       },
       "uh-loaded": {
         "name": "LOADED",
-        "desc": "",
+        "desc": "Pueblo pork green chili, bacon,\nscallions, cheddar",
         "price": "$7",
         "special": false,
         "hidden": false,
@@ -773,7 +773,7 @@
       },
       "uh-sauces": {
         "name": "SAUCES",
-        "desc": "",
+        "desc": "Honey-dijon, ranch, Ullr-Q sauce",
         "price": "",
         "special": false,
         "hidden": false,
@@ -781,7 +781,7 @@
       },
       "uh-kidsbox": {
         "name": "KIDS MEAL BOX",
-        "desc": "",
+        "desc": "Choose 1: burger*, chicken tenders, grilled cheese\nChoose 1: milk, apple juice, fruit punch\nServed with: fries, veggies & dip, healthy treat",
         "price": "$18.25",
         "special": false,
         "hidden": false,
@@ -789,7 +789,7 @@
       },
       "uh-caesar": {
         "name": "ULLRHOF CAESAR",
-        "desc": "",
+        "desc": "Romaine, kale, brioche croutons, parmesan",
         "price": "$16",
         "special": false,
         "hidden": false,
@@ -797,7 +797,7 @@
       },
       "uh-winter": {
         "name": "WINTER GREENS",
-        "desc": "",
+        "desc": "Kale, shaved brussels, broccoli, cabbage,\nspiced pepitas, honey mustard vinaigrette",
         "price": "$16",
         "special": false,
         "hidden": false,
@@ -846,7 +846,7 @@
       },
       "uh-shakes": {
         "name": "AVALANCHE SHAKES",
-        "desc": "",
+        "desc": "Cookies and cream, peanut butter cup, birthday\ncake, vanilla, chocolate",
         "price": "$9",
         "special": false,
         "hidden": false,
@@ -854,7 +854,7 @@
       },
       "uh-cookies": {
         "name": "COOKIES",
-        "desc": "",
+        "desc": "White chocolate macadamia, double chocolate,\noatmeal raisin, GF chocolate chunk,\nGF snickerdoodle",
         "price": "$8",
         "special": false,
         "hidden": false,
@@ -862,7 +862,7 @@
       },
       "ug-chicago": {
         "name": "CHICAGO-STYLE JUMBO CHAR DOG",
-        "desc": "",
+        "desc": "Mustard, onions, relish, pickles,\ntomato, sport pepper, celery salt",
         "price": "$15",
         "special": false,
         "hidden": false,
@@ -870,7 +870,7 @@
       },
       "ug-brat": {
         "name": "SHEBOYGAN BRATWURST",
-        "desc": "",
+        "desc": "Whole grain mustard, sauerkraut",
         "price": "$15",
         "special": false,
         "hidden": false,
@@ -878,7 +878,7 @@
       },
       "ug-apple": {
         "name": "CHICKEN APPLE SAUSAGE",
-        "desc": "",
+        "desc": "Giardiniera, honey mustard",
         "price": "$15",
         "special": false,
         "hidden": false,
@@ -886,7 +886,7 @@
       },
       "ug-minidogs": {
         "name": "BOX OF MINI DOGS",
-        "desc": "",
+        "desc": "Tossed in sweet Ullr-Q sauce",
         "price": "$15",
         "special": false,
         "hidden": false,
@@ -894,7 +894,7 @@
       },
       "ug-chips": {
         "name": "CHICAGO STYLE VINEGAR CHIPS",
-        "desc": "",
+        "desc": "Ullr-Q, blue cheese dip, or\nhorseradish cream",
         "price": "$8",
         "special": false,
         "hidden": false,
@@ -902,7 +902,7 @@
       },
       "ug-doughnuts": {
         "name": "HOT! DOUGHNUTS",
-        "desc": "",
+        "desc": "Cinnamon sugar, cinnamon\nroll glaze, royal icing",
         "price": "$10",
         "special": false,
         "hidden": false,
@@ -1086,7 +1086,7 @@
       },
       "um-freddo": {
         "name": "ULLR FREDDO",
-        "desc": "",
+        "desc": "Hot or iced Americano\ntopped with spiced\ncold foam",
         "price": "$8.50",
         "special": false,
         "hidden": false,
@@ -1094,7 +1094,7 @@
       },
       "um-cooler": {
         "name": "ULLR COOLER",
-        "desc": "",
+        "desc": "Spike any drink with the\nUllr Nordic Libation",
         "price": "+$6.00",
         "special": false,
         "hidden": false,
