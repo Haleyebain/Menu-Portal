@@ -6,7 +6,7 @@
 //   rotating items, switch the Wok closed screen on or off and write its message, write the
 //   message on the Closed screen, move dishes up, down
 //   and between the two columns of the Soup and Grill boards.
-//   Codes with digital-pricing: also every price.
+//   Codes with digital-pricing (leadership): also every price and the description of every dish.
 //   Nobody: item names and descriptions that aren't specials, which items exist,
 //   which items are specials.
 
@@ -32,7 +32,7 @@ function locked(doc, canPrice) {
     if (!it || typeof it !== "object") continue;
     delete it.hidden;
     if (it.special) { delete it.name; delete it.desc; delete it.price; }
-    if (canPrice) delete it.price;
+    if (canPrice) { delete it.price; delete it.desc; delete it.descSet; }
     for (const o of Array.isArray(it.opts) ? it.opts : []) if (o && (canPrice || it.special)) delete o.price;
   }
   delete d.cols;   // column layout is free to change; wellFormed() keeps each dish on its own board
@@ -86,7 +86,7 @@ function upgrade(doc, seed) {
   for (const [id, sv] of Object.entries(seed.items || {})) {
     const t = d.items[id];
     t.special = !!sv.special; if (sv.badge) t.badge = sv.badge; else delete t.badge;
-    if (!sv.special) { t.name = sv.name; t.desc = sv.desc; }
+    if (!sv.special) { t.name = sv.name; if (!t.descSet) t.desc = sv.desc; }   // leadership wording stays
     const old = Array.isArray(t.opts) ? t.opts : [];
     t.opts = (sv.opts || []).map((o, k) => ({ ...o, price: old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
   }
