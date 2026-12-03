@@ -137,6 +137,8 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 @font-face{font-family:"Neue Kabel";src:url(assets/fonts/neue-kabel-extrabold.otf) format("opentype");font-weight:800;font-display:block}
 @font-face{font-family:"Neue Kabel";src:url(assets/fonts/neue-kabel-light.otf) format("opentype");font-weight:300;font-display:block}
 @font-face{font-family:"Jost";src:url(assets/fonts/jost-800.ttf) format("truetype");font-weight:800;font-display:block}
+@font-face{font-family:"Neue Kabel";src:url(assets/fonts/neue-kabel-regular.otf) format("opentype");font-weight:400;font-display:block}
+@font-face{font-family:"Jost";src:url(assets/fonts/jost-400.ttf) format("truetype");font-weight:400;font-display:block}
 @font-face{font-family:"Jost";src:url(assets/fonts/jost-300.ttf) format("truetype");font-weight:300;font-display:block}
 @font-face{font-family:"DM Avenir";src:url(assets/fonts/avenir-medium.ttf) format("truetype");font-weight:500;font-display:block}
 .st{position:relative;width:1920px;height:1080px;overflow:hidden;background:#720808;color:#fff;font-family:"DM Avenir";-webkit-font-smoothing:antialiased}
@@ -155,6 +157,8 @@ select,.inp{background:var(--panel);border:1px solid var(--line);border-radius:v
 .st .cmsg2{position:absolute;white-space:pre;color:#F0DD90;font-weight:500;letter-spacing:.056em;line-height:1}
 .st .uhs{position:absolute}
 .st .uhp{position:absolute;white-space:pre;letter-spacing:0}
+#editor .linkbtn{all:unset;cursor:pointer;color:var(--muted);font-size:12px;text-decoration:underline;justify-self:start}
+.st .uhd{position:absolute;white-space:pre-line;letter-spacing:0}
 .st .hp{position:absolute;left:0;right:0;text-align:center;color:#F0DD90;line-height:1;font-weight:500;letter-spacing:.01em}
 </style>
 </head>
@@ -239,6 +243,26 @@ Object.assign(BOARDS, {"uh-left":{"name":"Sandwiches (left)","file":"Ullrhof_San
 /* Sundeck Café board: the same cut-from-the-design approach, prices in Avenir Medium like the other Sundeck boards */
 Object.assign(BOARDS, {"sd-cafe":{"name":"Café","file":"Sundeck_Cafe","kind":"slices","bg":"cafe-bg.png","src":"cafe-src.png","cols":[{"label":"Espresso","x0":60,"x1":740,"blocks":[{"y0":322,"y1":402,"id":"sd-espresso","opts":[{"x":394,"base":396,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"opt":0,"w":500},{"x":524,"base":396,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"opt":1,"w":500},{"x":643,"base":396,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"opt":2,"w":500}]}],"items":["sd-espresso"]},{"label":"Coffee & more","x0":60,"x1":640,"blocks":[{"y0":476,"y1":514,"id":"sd-americano","price":{"x":447,"base":507,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":538,"y1":579,"id":"sd-latte","price":{"x":447,"base":572,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":606,"y1":644,"id":"sd-cappuccino","price":{"x":447,"base":637,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":666,"y1":709,"id":"sd-mocha","price":{"x":447,"base":702,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":736,"y1":774,"id":"sd-hotchoc","price":{"x":447,"base":767,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":801,"y1":839,"id":"sd-chai","price":{"x":447,"base":832,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}}],"items":["sd-americano","sd-latte","sd-cappuccino","sd-mocha","sd-hotchoc","sd-chai"]},{"label":"Teas & cold drinks","x0":680,"x1":1045,"blocks":[{"y0":476,"y1":514,"id":"sd-hottea","price":{"x":941,"base":507,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":541,"y1":579,"id":"sd-matcha","price":{"x":941,"base":572,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":606,"y1":644,"id":"sd-coldbrew","price":{"x":941,"base":637,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":671,"y1":744,"id":"sd-nitro","price":{"x":941,"base":702,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":771,"y1":874,"id":"sd-refreshers","price":{"x":941,"base":802,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}},{"y0":894,"y1":997,"id":"sd-freddo","price":{"x":941,"base":925,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"w":500}}],"items":["sd-hottea","sd-matcha","sd-coldbrew","sd-nitro","sd-refreshers","sd-freddo"]},{"label":"Spritzes & warmers","x0":1180,"x1":1875,"blocks":[{"y0":361,"y1":439,"id":"sd-sarti"},{"y0":458,"y1":536,"id":"sd-aperol"},{"y0":555,"y1":630,"id":"sd-hugo"},{"y0":652,"y1":730,"id":"sd-cocoa"},{"y0":744,"y1":827,"id":"sd-irish"},{"y0":846,"y1":923,"id":"sd-alpen"}],"items":["sd-sarti","sd-aperol","sd-hugo","sd-cocoa","sd-irish","sd-alpen"]}],"fixed":[{"x":1463,"base":309,"cap":24,"color":"#720909","fam":"'DM Avenir'","full":true,"id":"sd-spritzprice","label":"Spritzes & warmers, every drink","w":500},{"x":570,"base":953,"cap":17,"color":"#720909","fam":"'DM Avenir'","full":true,"id":"sd-coldfoam","label":"Add cold foam","w":500}]}});
 const UH_FAM = "'Neue Kabel','Jost',sans-serif";
+/* Descriptions on the cut-from-the-design boards (Ullrhof, Ullrgrill, Ullrmarket, Sundeck Café). The design's own lettering
+   shows until leadership changes a description; then that description is covered and typed in on the design's
+   baselines (x, first baseline, cap height, line pitch), wrapping within wmax and shrinking a little to stay
+   within its original number of lines. text is the design's wording. */
+const DESCS = {"uh-classic":{"x":110,"base":337,"cap":28,"pitch":38.0,"color":"#d9d9d9","y0":300,"y1":388,"xr":834,"text":"Double patty, double American cheese,\nbacon, kosher pickle slice, LTO, special sauce","lines":2,"bg":"#264a5d","wmax":815,"w":400},"uh-combo":{"x":145,"base":527,"cap":28,"pitch":38.0,"color":"#264a5d","y0":494,"y1":575,"xr":741,"text":"Ullrhof classic double, fries, vanilla or\nchocolate shake, or fountain drink","lines":2,"bg":"#fed140","wmax":735,"w":400},"uh-freefall":{"x":109,"base":731,"cap":28,"pitch":38.0,"color":"#d9d9d9","y0":698,"y1":782,"xr":773,"text":"Double patty, double pepperjack cheese\ngriddled onion, Pueblo pork green chile","lines":2,"bg":"#264a5d","wmax":816,"w":400},"uh-longshot":{"x":109,"base":951,"cap":28,"pitch":38.0,"color":"#d9d9d9","y0":918,"y1":1040,"xr":873,"text":"Double patty, beef short rib, Brunson bacon, all\nfour cheeses, onion rings, fried pickle chips,\nspecial sauce (meant for sharing)","lines":3,"bg":"#264a5d","wmax":816,"w":400},"uh-sheer":{"x":1031,"base":278,"cap":28,"pitch":38.0,"color":"#d9d9d9","y0":245,"y1":326,"xr":1668,"text":"Blackened mahi mahi, mango habenero\nsalsa, coconut slaw","lines":2,"bg":"#264a5d","wmax":749,"w":400},"uh-sneaky":{"x":1030,"base":461,"cap":28,"pitch":38.0,"color":"#d9d9d9","y0":428,"y1":512,"xr":1652,"text":"Portobello burger, basil mayo, arugula,\nfontina cheese, grilled veggies","lines":2,"bg":"#264a5d","wmax":750,"w":400},"uh-jack":{"x":1031,"base":651,"cap":29,"pitch":38.0,"color":"#d9d9d9","y0":618,"y1":702,"xr":1764,"text":"Grilled or fried chicken breast, LTO, Brunson\nbacon, pepperjack cheese, ranchocado sauce","lines":2,"bg":"#264a5d","wmax":749,"w":400},"uh-kidsgc":{"x":1030,"base":847,"cap":28,"pitch":49.0,"color":"#d9d9d9","y0":815,"y1":851,"xr":1205,"text":"Texas toast","lines":1,"bg":"#264a5d","wmax":750,"w":400},"uh-swaps":{"x":1072,"base":1004,"cap":29,"pitch":50.8,"color":"#264a5d","y0":971,"y1":1017,"xr":1701,"text":"Make it a veggie patty or a lettuce bun!","lines":1,"bg":"#fed140","wmax":668,"w":400},"uh-tendies":{"x":113,"base":271,"cap":28,"pitch":49.0,"color":"#d9d9d9","y0":238,"y1":284,"xr":605,"text":"Tossed in Ullr-Q sauce or plain","lines":1,"bg":"#264a5d","wmax":812,"w":400},"uh-maxpark":{"x":149,"base":432,"cap":28,"pitch":35.0,"color":"#264a5d","y0":400,"y1":480,"xr":779,"text":"Popcorn chicken and waffle skyscraper,\nhot local honey, scallions","lines":2,"bg":"#fed140","wmax":736,"w":400},"uh-truffle":{"x":1016,"base":268,"cap":28,"pitch":49.0,"color":"#d9d9d9","y0":235,"y1":281,"xr":1394,"text":"Truffle aioli & parmesan","lines":1,"bg":"#264a5d","wmax":599,"w":400},"uh-loaded":{"x":1017,"base":404,"cap":28,"pitch":51.0,"color":"#d9d9d9","y0":371,"y1":465,"xr":1520,"text":"Pueblo pork green chili, bacon,\nscallions, cheddar","lines":2,"bg":"#264a5d","wmax":598,"w":400},"uh-sauces":{"x":1018,"base":608,"cap":28,"pitch":49.0,"color":"#d9d9d9","y0":575,"y1":621,"xr":1552,"text":"Honey-dijon, ranch, Ullr-Q sauce","lines":1,"bg":"#264a5d","wmax":597,"w":400},"uh-caesar":{"x":74,"base":267,"cap":28,"pitch":49.0,"color":"#d9d9d9","y0":234,"y1":280,"xr":765,"text":"Romaine, kale, brioche croutons, parmesan","lines":1,"bg":"#264a5d","wmax":816,"w":400},"uh-winter":{"x":69,"base":407,"cap":28,"pitch":51.0,"color":"#d9d9d9","y0":374,"y1":471,"xr":749,"text":"Kale, shaved brussels, broccoli, cabbage,\nspiced pepitas, honey mustard vinaigrette","lines":2,"bg":"#264a5d","wmax":821,"w":400},"uh-shakes":{"x":965,"base":262,"cap":29,"pitch":51.0,"color":"#d9d9d9","y0":229,"y1":323,"xr":1745,"text":"Cookies and cream, peanut butter cup, birthday\ncake, vanilla, chocolate","lines":2,"bg":"#264a5d","wmax":915,"w":400},"uh-cookies":{"x":965,"base":485,"cap":28,"pitch":51.0,"color":"#d9d9d9","y0":452,"y1":591,"xr":1739,"text":"White chocolate macadamia, double chocolate,\noatmeal raisin, GF chocolate chunk,\nGF snickerdoodle","lines":3,"bg":"#264a5d","wmax":915,"w":400},"ug-chicago":{"x":66,"base":469,"cap":29,"pitch":40.0,"color":"#000000","y0":436,"y1":522,"xr":595,"text":"Mustard, onions, relish, pickles,\ntomato, sport pepper, celery salt","lines":2,"bg":"#fed140","wmax":594,"w":400},"ug-brat":{"x":66,"base":707,"cap":28,"pitch":49.0,"color":"#000000","y0":674,"y1":720,"xr":594,"text":"Whole grain mustard, sauerkraut","lines":1,"bg":"#fed140","wmax":594,"w":400},"ug-apple":{"x":67,"base":910,"cap":29,"pitch":50.8,"color":"#000000","y0":877,"y1":923,"xr":506,"text":"Giardiniera, honey mustard","lines":1,"bg":"#fed140","wmax":593,"w":400},"ug-minidogs":{"x":716,"base":422,"cap":28,"pitch":49.0,"color":"#000000","y0":389,"y1":427,"xr":1184,"text":"Tossed in sweet Ullr-Q sauce","lines":1,"bg":"#fed140","wmax":579,"w":400},"ug-chips":{"x":718,"base":644,"cap":28,"pitch":40.0,"color":"#000000","y0":611,"y1":688,"xr":1149,"text":"Ullr-Q, blue cheese dip, or\nhorseradish cream","lines":2,"bg":"#fed140","wmax":577,"w":400},"ug-doughnuts":{"x":717,"base":856,"cap":29,"pitch":51.0,"color":"#000000","y0":823,"y1":920,"xr":1153,"text":"Cinnamon sugar, cinnamon\nroll glaze, royal icing","lines":2,"bg":"#fed140","wmax":578,"w":400},"um-freddo":{"x":1343,"base":693,"cap":23,"pitch":38.0,"color":"#efe4d2","y0":666,"y1":773,"xr":1638,"text":"Hot or iced Americano\ntopped with spiced\ncold foam","lines":3,"bg":"#693f23","wmax":519,"w":400},"um-cooler":{"x":1343,"base":886,"cap":23,"pitch":38.0,"color":"#efe4d2","y0":859,"y1":928,"xr":1655,"text":"Spike any drink with the\nUllr Nordic Libation","lines":2,"bg":"#693f23","wmax":519,"w":400},"sd-refreshers":{"x":694,"base":831,"cap":17,"pitch":32.0,"color":"#720909","y0":809,"y1":872,"xr":989,"text":"Mango | Strawberry\nHibiscus Strawberry | Peach","lines":2,"bg":"#ffffff","wmax":351,"w":400,"fam":"'DM Avenir'"},"sd-freddo":{"x":693,"base":955,"cap":17,"pitch":30.0,"color":"#720909","y0":933,"y1":995,"xr":944,"text":"Hot or Iced Americano,\nSpiced Cold Foam","lines":2,"bg":"#ffffff","wmax":352,"w":400,"fam":"'DM Avenir'"},"sd-sarti":{"x":1191,"base":427,"cap":18,"pitch":31.5,"color":"#720909","y0":405,"y1":437,"xr":1861,"text":"Sarti Rosa Aperitivo, Prosecco, Fever-Tree Club Soda, Orange","lines":1,"bg":"#ffffff","wmax":684,"w":400,"fam":"'DM Avenir'"},"sd-aperol":{"x":1190,"base":524,"cap":17,"pitch":29.8,"color":"#720909","y0":502,"y1":534,"xr":1720,"text":"Aperol, Prosecco, Fever-Tree Club Soda, Orange","lines":1,"bg":"#ffffff","wmax":685,"w":400,"fam":"'DM Avenir'"},"sd-hugo":{"x":1191,"base":621,"cap":18,"pitch":31.5,"color":"#720909","y0":599,"y1":628,"xr":1804,"text":"St-Germain, Prosecco, Fever-Tree Club Soda, Lime, Mint","lines":1,"bg":"#ffffff","wmax":684,"w":400,"fam":"'DM Avenir'"},"sd-cocoa":{"x":1192,"base":718,"cap":17,"pitch":29.8,"color":"#720909","y0":696,"y1":728,"xr":1703,"text":"Ullr Schnapps, Hot Chocolate, Whipped Cream","lines":1,"bg":"#ffffff","wmax":683,"w":400,"fam":"'DM Avenir'"},"sd-irish":{"x":1192,"base":815,"cap":17,"pitch":29.8,"color":"#720909","y0":793,"y1":825,"xr":1760,"text":"Baileys Irish Cream, Hot Chocolate, Whipped Cream","lines":1,"bg":"#ffffff","wmax":683,"w":400,"fam":"'DM Avenir'"},"sd-alpen":{"x":1191,"base":912,"cap":18,"pitch":31.5,"color":"#720909","y0":890,"y1":921,"xr":1828,"text":"Grand Marnier, Hennessy V.S.O.P. Privilège, Hot Chocolate","lines":1,"bg":"#ffffff","wmax":684,"w":400,"fam":"'DM Avenir'"},"uh-kidsbox":{"x":1017,"base":920,"cap":29,"pitch":51.0,"color":"#d9d9d9","y0":885,"y1":1035,"xr":1829,"text":"Choose 1: burger*, chicken tenders, grilled cheese\nChoose 1: milk, apple juice, fruit punch\nServed with: fries, veggies & dip, healthy treat","lines":3,"bg":"#264a5d","wmax":883,"w":400}};
+const descEdited = (id, it) => DESCS[id] && it && String(it.desc ?? "") !== DESCS[id].text;
+function uhDesc(st, id, it, shift, live) {
+  const d = DESCS[id], fam = d.fam || UH_FAM, w = d.w || 400, M = uhMetrics(w, fam);
+  const cover = document.createElement("div"); cover.dataset.bar = "";
+  cover.style.cssText = `position:absolute;left:${d.x - 4}px;top:${d.y0 - shift}px;width:${d.xr - d.x + 9}px;height:${d.y1 - d.y0 + 1}px;background:${d.bg}`;
+  st.appendChild(cover);
+  const text = String(it.desc || "").trim(); if (!text) return false;
+  const el = document.createElement("div"); el.className = "uhd"; el.textContent = text; if (live) el.dataset.id = id; st.appendChild(el);
+  let k = 1;
+  const set = () => { const fs = d.cap / M.cap * k, L = d.pitch * k;
+    el.style.cssText = `left:${d.x}px;width:${d.wmax}px;top:${(d.base - shift - ((L - fs) / 2 + M.base * fs)).toFixed(2)}px;font:${w} ${fs.toFixed(2)}px/${L.toFixed(2)}px ${fam};color:${d.color}`;
+    return el.offsetHeight <= Math.ceil(L * d.lines) + 1 && el.scrollWidth <= d.wmax + 1; };   /* line boxes, not glyph overhang */
+  while (!set() && k > 0.8) k = Math.round((k - 0.04) * 100) / 100;
+  return el.offsetHeight > Math.ceil(d.pitch * k * d.lines) + 1;
+}
 const uhCache = {};
 /* digit height and baseline position for a weight, measured in the font actually showing */
 function uhMetrics(w, fam = UH_FAM) {
@@ -250,7 +274,7 @@ function uhMetrics(w, fam = UH_FAM) {
   d.innerHTML = `0<span style="display:inline-block;width:0;height:0;vertical-align:baseline"></span>`; document.body.appendChild(d);
   const base = (d.lastChild.getBoundingClientRect().top - d.getBoundingClientRect().top) / 100; d.remove();
   const v = { cap: cap || 0.7, base, jost };
-  if (document.fonts.status === "loaded") uhCache[key] = v;
+  if (document.fonts.status === "loaded" && document.fonts.check(`${w} 100px ${fam}`)) uhCache[key] = v;
   return v;
 }
 /* a price at its design spot: left edge x, digits sitting on baseline base, digit height cap */
@@ -269,7 +293,7 @@ function uhSlice(st, B, sx, sy, w, h, dx, dy, id, live) {
   st.appendChild(el);
 }
 function layoutSlices(st, B, live) {
-  const I = S.doc.items;
+  const I = S.doc.items; let over = false;
   st.innerHTML = `<img class="art" alt="" src="${P().art}${B.bg}${ART_V}">`;
   for (const c of B.cols) {
     const w = c.x1 - c.x0 + 1; let shift = 0;
@@ -279,6 +303,7 @@ function layoutSlices(st, B, live) {
       const top = b.y0 - shift, end = b.inline ? b.inline.y0 - 1 : b.y1;
       uhSlice(st, B, c.x0, b.y0, w, end - b.y0 + 1, c.x0, top, b.id, live);
       if (b.price && it && String(it.price || "").trim()) uhPrice(st, it.price, b.price, 800, b.price.base - shift, b.price.x, b.id, live);
+      if (descEdited(b.id, it)) over = uhDesc(st, b.id, it, shift, live) || over;
       for (const op of b.opts || []) { const t = String(it?.opts?.[op.opt]?.price || "").trim(); if (t) uhPrice(st, t, op, 800, op.base - shift, op.x, b.id, live); }   /* e.g. espresso single / double / triple */
       if (b.inline) {   /* a line with prices inside it: the words after a price move with its width */
         const L = b.inline, h = L.y1 - L.y0 + 1; let off = 0;
@@ -291,8 +316,9 @@ function layoutSlices(st, B, live) {
       }
     });
   }
-  for (const f of B.fixed || []) { const it = I[f.id]; if (it && !it.hidden && String(it.price || "").trim()) uhPrice(st, it.price, f, 800, f.base, f.x, f.id, live); }
-  return false;
+  for (const f of B.fixed || []) { const it = I[f.id]; if (it && !it.hidden && String(it.price || "").trim()) uhPrice(st, it.price, f, 800, f.base, f.x, f.id, live);
+    if (descEdited(f.id, it)) over = uhDesc(st, f.id, it, 0, live) || over; }
+  return over;
 }
 /* the tag in front of a special's name: Grill 3 SPECIAL, soup board SOUP OF THE DAY */
 const BADGES = { special: { src: "special-badge.png", w: 113, h: 40, dx: 124, dy: 0 }, sotd: { src: "sotd-badge.png", w: 257, h: 40, dx: 271, dy: -2 } };
@@ -481,8 +507,15 @@ function priceField(path, value, label, editable) {
     ? `<label class="pr-in">${esc(label)}<input data-k="${path}" value="${esc(value)}" inputmode="decimal" aria-label="${esc(label)} price"></label>`
     : (value ? `<span class="pr-ro" title="Prices are set by F&amp;B leadership">${label === "Price" ? "" : `<span class="hint" style="font-weight:400">${esc(label)}</span> `}${esc(value)}</span>` : "");
 }
+/* leadership (the pricing codes) may rewrite descriptions of regular dishes */
+const descOK = (id, it) => S.canWrite && S.canPrice && !it.special && (DESCS[id] || (BOARDS[S.board].kind !== "slices" && !BOARDS[S.board].rows));
+function descField(id, it) {
+  const orig = DESCS[id] ? `<button class="linkbtn" data-act="descReset" data-id="${id}" title="Go back to the wording on the design">Use the design’s wording</button>` : "";
+  return `<textarea rows="1" data-k="items.${id}.desc" aria-label="Description of ${esc(it.name.replace(/\n/g, " "))}" placeholder="Description">${esc(it.desc || "")}</textarea>${orig}`;
+}
 function itemText(id, it, special) {
   const canSpecial = S.canWrite && special, sotd = it.badge === "sotd", tag = sotd ? "SOUP OF THE DAY" : "SPECIAL";
+  if (!special && descOK(id, it)) return `<div class="txt"><div class="nmtxt">${esc(it.name)}</div>${descField(id, it)}</div>`;
   return canSpecial
     ? `<div class="txt"><div><span class="badge">${tag}</span><span class="hint">${sotd ? "Type today’s soup, its ingredients and the bowl and cup prices." : "Today’s special. Type the dish, ingredients and price."}</span></div>
         <textarea rows="1" data-k="items.${id}.name" aria-label="Special name" placeholder="Name of dish">${esc(it.name)}</textarea>
@@ -549,7 +582,7 @@ function renderEditor() {
       for (const f of B.fixed || []) {
         const it = d.items[f.id]; if (!it) continue;
         body += `<section class="card"><div class="card-h"><b>${esc(f.label)}</b><small>The box itself is part of the board design</small></div><div class="card-b">
-          <div class="row" data-row="${f.id}" style="grid-template-columns:minmax(0,1fr) auto"><div class="txt"><div class="nmtxt">${esc(it.name)}</div></div>
+          <div class="row" data-row="${f.id}" style="grid-template-columns:minmax(0,1fr) auto"><div class="txt"><div class="nmtxt">${esc(it.name)}</div>${DESCS[f.id] && S.canWrite && S.canPrice ? descField(f.id, it) : ""}</div>
           <div class="prices">${priceField(`items.${f.id}.price`, it.price, "Price", S.canWrite && S.canPrice)}</div></div></div></section>`;
       }
     }
@@ -564,6 +597,7 @@ ed.addEventListener("input", e => {
   const t = e.target; if (!t.dataset.k || !S.canWrite) return;
   if (t.tagName === "TEXTAREA") fitTA(t);
   let v = t.value;
+  const dm = /^items\.([^.]+)\.desc$/.exec(t.dataset.k); if (dm && S.doc.items[dm[1]] && !S.doc.items[dm[1]].special) S.doc.items[dm[1]].descSet = true;   /* leadership wording: kept even when the design file changes */
   if (t.dataset.k === "closed.msg") { v = v.toUpperCase().replace(/\n/g, " "); const mb = (P().closed || []).find(b => BOARDS[b].msg); if (mb && S.board !== mb) { S.board = mb; setPath(S.doc, t.dataset.k, v); changed(false); renderPreview(); return; } }
   setPath(S.doc, t.dataset.k, v); changed(false);
 });
@@ -580,6 +614,7 @@ function swapCards(a, b) {
 ed.addEventListener("click", e => {
   const b = e.target.closest("[data-act]");
   if (b && b.dataset.act === "tab") { S.board = b.dataset.b; S.picked = null; try { localStorage.setItem("dm.board", S.board); localStorage.setItem("dm.board." + S.prop, S.board); } catch (er) {} ed.scrollTop = 0; renderEditor(); renderPreview(); return; }
+  if (b && b.dataset.act === "descReset" && S.canWrite && S.canPrice) { const it = items()[b.dataset.id]; it.desc = DESCS[b.dataset.id].text; delete it.descSet; changed(true); return; }
   if (b && b.dataset.act === "hide" && S.canWrite) { const it = items()[b.dataset.id]; it.hidden = !it.hidden; changed(true); return; }
   /* tap to swap, for touch screens */
   const c = e.target.closest(".dcard");
@@ -680,7 +715,7 @@ function syncSeed(doc, seed) {
   for (const [id, sv] of Object.entries(seed.items)) {
     const t = doc.items[id]; if (!t) continue;
     t.special = !!sv.special; if (sv.badge) t.badge = sv.badge; else delete t.badge;
-    if (!sv.special) { t.name = sv.name; t.desc = sv.desc; }
+    if (!sv.special) { t.name = sv.name; if (!t.descSet) t.desc = sv.desc; }
     const old = Array.isArray(t.opts) ? t.opts : [];
     t.opts = (sv.opts || []).map((o, k) => ({ ...o, price: old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
   }
@@ -899,7 +934,9 @@ async function boot() {
   try { seeds = await (await fetch("data/digital-seed.json", { cache: "no-store" })).json(); }
   catch (e) { ed.innerHTML = `<div class="empty">The boards didn’t load. Reload the page.</div>`; return; }
   S.seeds = seeds; S.seed = seeds[S.prop];
-  await Promise.all([document.fonts.load('500 51px "DM Avenir"'), document.fonts.load('400 32px "DM Avenir"')]);
+  /* every face a board can draw with, loaded before anything is measured */
+  await Promise.all(['500 51px "DM Avenir"', '400 32px "DM Avenir"', ...[300, 400, 800].flatMap(w => [`${w} 40px "Neue Kabel"`, `${w} 40px "Jost"`])]
+    .map(f => document.fonts.load(f).catch(() => {})));
   S.db = PORTAL.db("digital-menus");
   S.db.collection("menus").onSnapshot(onSnapshot, () => setStatus("err", "Connection lost. Reload the page."));
 }
