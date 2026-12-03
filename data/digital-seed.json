@@ -410,6 +410,187 @@
         "special": true,
         "hidden": false,
         "opts": []
+      },
+      "sd-espresso": {
+        "name": "ESPRESSO",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": [
+          {
+            "name": "Single",
+            "price": "$5.50"
+          },
+          {
+            "name": "Double",
+            "price": "$6.50"
+          },
+          {
+            "name": "Triple",
+            "price": "$7.50"
+          }
+        ]
+      },
+      "sd-americano": {
+        "name": "AMERICANO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-latte": {
+        "name": "CAFFÈ LATTE",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-cappuccino": {
+        "name": "CAPPUCCINO",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-mocha": {
+        "name": "CAFFÈ MOCHA",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-hotchoc": {
+        "name": "HOT CHOCOLATE",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-chai": {
+        "name": "CHAI TEA LATTE",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-hottea": {
+        "name": "HOT TEA",
+        "desc": "",
+        "price": "$6",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-matcha": {
+        "name": "MATCHA",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-coldbrew": {
+        "name": "COLD BREW",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-nitro": {
+        "name": "NITRO COLD BREW",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-refreshers": {
+        "name": "REFRESHERS",
+        "desc": "",
+        "price": "$8",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-freddo": {
+        "name": "ULLR FREDDO",
+        "desc": "",
+        "price": "$8.50",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-sarti": {
+        "name": "SARTI SPRITZ",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-aperol": {
+        "name": "APEROL SPRITZ",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-hugo": {
+        "name": "ST-GERMAIN HUGO SPRITZ",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-cocoa": {
+        "name": "ULLR NORDIC HOT COCOA",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-irish": {
+        "name": "IRISH APRÈS",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-alpen": {
+        "name": "ALPEN GLOW",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-spritzprice": {
+        "name": "SPRITZES & WARMERS, EVERY DRINK",
+        "desc": "",
+        "price": "$18",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "sd-coldfoam": {
+        "name": "ADD COLD FOAM",
+        "desc": "",
+        "price": "+$1",
+        "special": false,
+        "hidden": false,
+        "opts": []
       }
     },
     "wok": {
