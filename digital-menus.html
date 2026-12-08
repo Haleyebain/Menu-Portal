@@ -292,14 +292,21 @@ function uhSlice(st, B, sx, sy, w, h, dx, dy, id, live) {
   el.style.cssText = `left:${dx}px;top:${dy}px;width:${w}px;height:${h}px;background:url("${src}") -${sx}px -${sy}px / 1920px 1080px no-repeat`;
   st.appendChild(el);
 }
-function layoutSlices(st, B, live) {
+function layoutSlices(st, B, live, bid) {
   const I = S.doc.items; let over = false;
   st.innerHTML = `<img class="art" alt="" src="${P().art}${B.bg}${ART_V}">`;
-  for (const c of B.cols) {
+  const order = MOVABLE.includes(bid) ? colsOf(bid) : null;
+  B.cols.forEach((c, ci) => {
     const w = c.x1 - c.x0 + 1; let shift = 0;
-    c.blocks.forEach((b, k) => {
-      const it = b.id ? I[b.id] : null;
-      if (it && it.hidden) { const next = c.blocks[k + 1]; if (next) shift += next.y0 - b.y0; return; }
+    /* each dish's room is the design's distance to the next one; in a saved order the dishes stack one after another */
+    const room = c.blocks.map((b, k) => c.blocks[k + 1] ? c.blocks[k + 1].y0 - b.y0 : b.y1 - b.y0 + 1 + (c.blocks.length > 1 ? c.blocks[1].y0 - c.blocks[0].y1 - 1 : 0));
+    let seq = c.blocks.map((b, k) => k);
+    if (order && order[ci]) { const pos = id => order[ci].indexOf(id); const fixed = seq.filter(k => !c.blocks[k].id || pos(c.blocks[k].id) < 0), moving = seq.filter(k => c.blocks[k].id && pos(c.blocks[k].id) >= 0).sort((a, b) => pos(c.blocks[a].id) - pos(c.blocks[b].id)); seq = [...fixed, ...moving]; }
+    let cursor = c.blocks[0] ? c.blocks[0].y0 : 0;   /* the column starts where its first dish does in the design */
+    seq.forEach(k => {
+      const b = c.blocks[k], it = b.id ? I[b.id] : null;
+      if (it && it.hidden) return;
+      shift = b.y0 - cursor; cursor += room[k];
       const top = b.y0 - shift, end = b.inline ? b.inline.y0 - 1 : b.y1;
       uhSlice(st, B, c.x0, b.y0, w, end - b.y0 + 1, c.x0, top, b.id, live);
       if (b.price && it && String(it.price || "").trim()) uhPrice(st, it.price, b.price, 800, b.price.base - shift, b.price.x, b.id, live);
@@ -315,7 +322,7 @@ function layoutSlices(st, B, live) {
         }
       }
     });
-  }
+  });
   for (const f of B.fixed || []) { const it = I[f.id]; if (it && !it.hidden && String(it.price || "").trim()) uhPrice(st, it.price, f, 800, f.base, f.x, f.id, live);
     if (descEdited(f.id, it)) over = uhDesc(st, f.id, it, 0, live) || over; }
   return over;
@@ -336,7 +343,9 @@ const clone = o => JSON.parse(JSON.stringify(o));
 const P = () => PROPS.find(p => p.id === S.prop);
 const items = () => S.doc.items;
 /* column boards whose dishes can be moved between the left and right columns */
-const MOVABLE = ["soup", "grill1", "grill2", "grill3"];
+const MOVABLE = ["soup", "grill1", "grill2", "grill3", "sd-cafe"];
+/* boards cut from a design (the Café): dishes reorder within their own column only */
+const sameColOnly = bid => BOARDS[bid]?.kind === "slices";
 /* [left, right] plus, on boards with a tray, [not on the board] */
 const defaultCols = bid => [...BOARDS[bid].cols.map(c => c.items), ...(BOARDS[bid].tray ? [BOARDS[bid].tray] : [])];
 /* only dishes that exist in the data: a page newer than its data file still loads */
@@ -358,7 +367,7 @@ function priceHTML(price, thin) { return price ? `<span class="sep${thin ? " thi
 /* draws one board into a .st element; returns true when something runs past its space */
 function layout(st, bid, live) {
   const B = BOARDS[bid], d = S.doc, I = d.items, tag = id => live ? ` data-id="${id}"` : "";
-  if (B.kind === "slices") return layoutSlices(st, B, live);
+  if (B.kind === "slices") return layoutSlices(st, B, live, bid);
   if (B.kind === "closed") {
     st.innerHTML = `<img class="art" alt="" src="${P().art}${B.art}${ART_V}">`;
     const msg = B.msg && String((d.closed && d.closed.msg) || "").trim().replace(/\s*\n\s*/g, " ");
@@ -526,10 +535,10 @@ function rowHTML(id, ci) {
   const it = items()[id], editPrice = S.canWrite && (S.canPrice || it.special), mv = ci != null && MOVABLE.includes(S.board) && S.canWrite;
   const opts = (it.opts || []).map((o, k) => priceField(`items.${id}.opts.${k}.price`, o.price, o.name, S.canWrite && (S.canPrice || it.special))).join("");
   return `<div class="row${it.hidden ? " off" : ""}${mv ? " mv" : ""}${S.pickedRow === id ? " picked" : ""}" data-row="${id}"${mv ? ` data-col="${ci}"` : ""}>
-    ${mv ? `<span class="grip" draggable="true" data-rowdrag="${id}" title="Drag to move this dish up, down or to the other column" aria-hidden="true">${ICON.grip}</span>` : ""}
+    ${mv ? `<span class="grip" draggable="true" data-rowdrag="${id}" title="${sameColOnly(S.board) ? "Drag to move this dish up or down" : "Drag to move this dish up, down or to the other column"}" aria-hidden="true">${ICON.grip}</span>` : ""}
     <button class="ib" data-act="hide" data-id="${id}" aria-pressed="${it.hidden}" title="${it.hidden ? "Hidden from the board. Click to show" : "Showing. Click to hide when it’s unavailable"}" aria-label="${it.hidden ? "Show" : "Hide"} ${esc(it.name)}"${S.canWrite ? "" : " disabled"}>${it.hidden ? ICON.eyeOff : ICON.eye}</button>
     ${itemText(id, it, it.special)}
-    <div class="prices">${(it.opts || []).some(x => x.size) && !it.price ? "" : priceField(`items.${id}.price`, it.price, "Price", editPrice)}${opts}</div>${mv ? `
+    <div class="prices">${(it.opts || []).some(x => x.size) && !it.price ? "" : priceField(`items.${id}.price`, it.price, "Price", editPrice)}${opts}</div>${mv && !sameColOnly(S.board) ? `
     <button class="ib" data-act="cross" data-id="${id}" title="${ci === 2 ? "Add to the board, at the bottom of the left column" : `Move to the ${ci ? "left" : "right"} column`}" aria-label="${ci === 2 ? `Add ${esc(it.name.replace(/\n/g, " "))} to the board` : `Move ${esc(it.name.replace(/\n/g, " "))} to the ${ci ? "left" : "right"} column`}">${ICON.swap}</button>` : ""}</div>`;
 }
 function dcardHTML(id, where, idx) {
@@ -577,8 +586,8 @@ function renderEditor() {
     if (B.rows) body += B.rows.map((r, i) => `<section class="card"><div class="card-h"><b>${i ? "Second row" : "Top row"}</b></div><div class="card-b">${r.items.filter(id => d.items[id]).map(id => rowHTML(id)).join("")}</div></section>`).join("");
     else {
       const mv = MOVABLE.includes(S.board) && S.canWrite;
-      body += colsOf(S.board).map((ids, ci) => `<section class="card"><div class="card-h"><b>${esc(B.cols[ci]?.label || ["Left column", "Right column", "Not on the board"][ci])}</b>${mv && ci === 0 ? "<small>Drag the dots to move a dish, or use the arrows to send it across</small>" : ci === 2 ? "<small>Drag a dish onto a column to add it to the board</small>" : ""}</div>
-        <div class="card-b colbox" data-colbox="${ci}">${ids.map(id => rowHTML(id, ci)).join("") || `<div class="empty-col">${ci === 2 ? "Nothing waiting. Drag a dish here to take it off the board." : "No dishes here. Drag one in."}</div>`}</div></section>`).join("");
+      body += colsOf(S.board).map((ids, ci) => `<section class="card"><div class="card-h"><b>${esc(B.cols[ci]?.label || ["Left column", "Right column", "Not on the board"][ci])}</b>${sameColOnly(S.board) ? (mv && ci === 0 ? "<small>Drag the dots to reorder the drinks in each section</small>" : "") : mv && ci === 0 ? "<small>Drag the dots to move a dish, or use the arrows to send it across</small>" : ci === 2 ? "<small>Drag a dish onto a column to add it to the board</small>" : ""}</div>
+        <div class="card-b colbox" data-colbox="${ci}">${ids.map(id => rowHTML(id, ci)).join("") || `<div class="empty-col">${sameColOnly(S.board) ? "Nothing here." : ci === 2 ? "Nothing waiting. Drag a dish here to take it off the board." : "No dishes here. Drag one in."}</div>`}</div></section>`).join("");
       for (const f of B.fixed || []) {
         const it = d.items[f.id]; if (!it) continue;
         body += `<section class="card"><div class="card-h"><b>${esc(f.label)}</b><small>The box itself is part of the board design</small></div><div class="card-b">
@@ -638,6 +647,7 @@ function moveDish(id, toCol, toIdx) {
 let rdrag = null;
 function dropSpot(e) {   /* which column, and where in it, the pointer is over */
   const box = e.target.closest("[data-colbox]"); if (!box) return null;
+  if (sameColOnly(S.board) && !colsOf(S.board)[+box.dataset.colbox]?.includes(rdrag)) return null;
   const rows = [...box.querySelectorAll(".row[data-col]")].filter(r => r.dataset.row !== rdrag);
   let idx = rows.length;
   for (let k = 0; k < rows.length; k++) { const r = rows[k].getBoundingClientRect(); if (e.clientY < r.top + r.height / 2) { idx = k; break; } }
