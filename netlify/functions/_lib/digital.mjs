@@ -14,7 +14,8 @@ export const DIGITAL_PROPS = ["sundeck", "merrygoround", "ullrhof", "buttermilk"
 
 const MAX_TEXT = 400;
 // boards whose column layout may be rearranged, and the item-id prefix of the dishes on each
-const MOVABLE = { soup: "sp-", grill1: "g1-", grill2: "g2-", grill3: "g3-" };
+const MOVABLE = { soup: "sp-", grill1: "g1-", grill2: "g2-", grill3: "g3-", "sd-cafe": "sd-" };
+const MAX_COLS = { "sd-cafe": 4 };   // espresso, coffee, teas, spritzes
 const META = ["updatedAt", "updatedBy", "clientId", "_editor"];
 
 function stable(v) {
@@ -66,7 +67,7 @@ function wellFormed(doc) {
     if (typeof doc.cols !== "object" || Array.isArray(doc.cols)) return false;
     for (const [bid, cols] of Object.entries(doc.cols)) {
       const pre = MOVABLE[bid]; if (!pre) return false;
-      if (!Array.isArray(cols) || cols.length < 2 || cols.length > 3 || !cols.every(Array.isArray)) return false;   // left, right, and the "not on the board" tray
+      if (!Array.isArray(cols) || cols.length < 2 || cols.length > (MAX_COLS[bid] || 3) || !cols.every(Array.isArray)) return false;   // left, right, and the "not on the board" tray
       const ids = cols.flat();
       if (new Set(ids).size !== ids.length) return false;
       if (!ids.every(id => typeof id === "string" && id.startsWith(pre) && doc.items[id])) return false;
