@@ -87,8 +87,9 @@ function upgrade(doc, seed) {
     const t = d.items[id];
     t.special = !!sv.special; if (sv.badge) t.badge = sv.badge; else delete t.badge;
     if (!sv.special) { t.name = sv.name; if (!t.descSet) t.desc = sv.desc; }   // leadership wording stays
+    const newPrices = sv.pv && t.pv !== sv.pv; if (newPrices) { t.price = sv.price; t.pv = sv.pv; }   // a new design's prices replace saved ones once
     const old = Array.isArray(t.opts) ? t.opts : [];
-    t.opts = (sv.opts || []).map((o, k) => ({ ...o, price: old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
+    t.opts = (sv.opts || []).map((o, k) => ({ ...o, price: !newPrices && old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
   }
   if (d.wok && seed.wok) {
     const have = new Set([...(d.wok.slots || []), ...(d.wok.pool || [])]);
