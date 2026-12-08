@@ -959,18 +959,20 @@
       "um-single": {
         "name": "ESPRESSO SINGLE",
         "desc": "",
-        "price": "$5.50",
+        "price": "$6.25",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-double": {
         "name": "ESPRESSO DOUBLE",
         "desc": "",
-        "price": "$6.50",
+        "price": "$7.00",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-americano": {
         "name": "AMERICANO",
@@ -978,7 +980,8 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-macchiato": {
         "name": "MACCHIATO",
@@ -986,7 +989,8 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-cortado": {
         "name": "CORTADO",
@@ -994,7 +998,8 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-flatwhite": {
         "name": "FLAT WHITE",
@@ -1002,7 +1007,8 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-cappuccino": {
         "name": "CAPPUCCINO",
@@ -1010,23 +1016,26 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-latte": {
         "name": "LATTE",
         "desc": "",
-        "price": "$8.00",
+        "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-specialty": {
         "name": "SPECIALTY LATTE",
         "desc": "",
-        "price": "$8.00",
+        "price": "$8.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-chai": {
         "name": "CHAI LATTE",
@@ -1034,7 +1043,8 @@
         "price": "$7.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-mocha": {
         "name": "MOCHA",
@@ -1042,7 +1052,8 @@
         "price": "$5.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-tea": {
         "name": "HOT TEA",
@@ -1050,39 +1061,44 @@
         "price": "$5.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-cocoa": {
         "name": "HOT COCOA",
         "desc": "",
-        "price": "$5.50",
+        "price": "$5.75",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
-      "um-juice": {
-        "name": "FRESH JUICE",
+      "um-sipping": {
+        "name": "ITALIAN SIPPING CHOCOLATE",
         "desc": "",
-        "price": "$10.50",
+        "price": "$9.00",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-hot": {
         "name": "HOT COFFEE",
         "desc": "",
-        "price": "$5.50",
+        "price": "$5.75",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-iced": {
         "name": "ICED COFFEE",
         "desc": "",
-        "price": "$5.50",
+        "price": "$5.75",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-freddo": {
         "name": "ULLR FREDDO",
@@ -1090,7 +1106,8 @@
         "price": "$8.50",
         "special": false,
         "hidden": false,
-        "opts": []
+        "opts": [],
+        "pv": "20261207"
       },
       "um-cooler": {
         "name": "ULLR COOLER",
@@ -1098,7 +1115,104 @@
         "price": "+$6.00",
         "special": false,
         "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-croissant": {
+        "name": "CROISSANT",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-chococroissant": {
+        "name": "CHOCOLATE CROISSANT",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-muffin": {
+        "name": "MUFFIN",
+        "desc": "",
+        "price": "$6.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-cinnamon": {
+        "name": "CINNAMON ROLL",
+        "desc": "",
+        "price": "$9.00",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-scone": {
+        "name": "SCONE",
+        "desc": "",
+        "price": "$6.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-quiche": {
+        "name": "QUICHE MUFFIN",
+        "desc": "",
+        "price": "$6.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-bagel": {
+        "name": "BAGEL with cream cheese or butter",
+        "desc": "",
+        "price": "$7.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
+      },
+      "up-choicebread": {
+        "name": "CHOICE OF: CROISSANT | BAGEL",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
         "opts": []
+      },
+      "up-choicemeat": {
+        "name": "CHOICE OF: HAM | BACON | NONE",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "up-add": {
+        "name": "ADD: CHEESE | EGG",
+        "desc": "",
+        "price": "",
+        "special": false,
+        "hidden": false,
+        "opts": []
+      },
+      "up-sandwich": {
+        "name": "BREAKFAST SANDWICHES",
+        "desc": "",
+        "price": "$12.50",
+        "special": false,
+        "hidden": false,
+        "opts": [],
+        "pv": "20261207"
       }
     },
     "wok": {
