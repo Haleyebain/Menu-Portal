@@ -14,7 +14,7 @@ export const DIGITAL_PROPS = ["sundeck", "merrygoround", "ullrhof", "buttermilk"
 
 const MAX_TEXT = 400;
 // boards whose column layout may be rearranged, and the item-id prefix of the dishes on each
-const MOVABLE = { soup: "sp-", grill1: "g1-", grill2: "g2-", grill3: "g3-", "sd-cafe": "sd-" };
+const MOVABLE = { soup: "sp-", grill1: "g1-", grill2: "g2-", grill3: "g3-", "sd-cafe": "sd-", "mg-bowls": "mg-", "mg-tortas": "mg-" };
 const MAX_COLS = { "sd-cafe": 4 };   // espresso, coffee, teas, spritzes
 const META = ["updatedAt", "updatedBy", "clientId", "_editor"];
 
