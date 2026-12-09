@@ -591,6 +591,14 @@
     "special": false,
     "hidden": false,
     "opts": []
+   },
+   "g3-80th": {
+    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": true,
+    "opts": []
    }
   },
   "wok": {
@@ -1205,6 +1213,14 @@
     "hidden": false,
     "opts": [],
     "pv": "20261209"
+   },
+   "uh-80th": {
+    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": true,
+    "opts": []
    }
   },
   "wok": {
@@ -1554,6 +1570,14 @@
     "price": "$10.50",
     "special": false,
     "hidden": false,
+    "opts": []
+   },
+   "mg-80th": {
+    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": true,
     "opts": []
    }
   },
