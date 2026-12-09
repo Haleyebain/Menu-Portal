@@ -1,1579 +1,1571 @@
 {
-  "sundeck": {
-    "items": {
-      "pz-slice": {
-        "name": "BY THE SLICE",
-        "desc": "",
-        "price": "$10.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "pz-whole": {
-        "name": "WHOLE PIZZA",
-        "desc": "",
-        "price": "$59.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "pz-calzone": {
-        "name": "CALZONE",
-        "desc": "",
-        "price": "$18.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "pz-gf": {
-        "name": "GLUTEN-FREE INDIVIDUAL PIZZA",
-        "desc": "",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-tonkotsu": {
-        "name": "TONKOTSU RAMEN",
-        "desc": "Hoisin Pork Belly, Soft Egg, Bean Sprouts,\nSnap Peas, Scallions",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-vegan": {
-        "name": "SUNDECK VEGAN STIR-FRY",
-        "desc": "Fresh Vegetables, Tempeh, Double Black Soy Sauce\nover Rice",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-udon": {
-        "name": "BEEF UDON NOODLE BOWL",
-        "desc": "Spiced Beef Broth, Sliced Prime Rib,\nFresh Vegetables",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-salmon": {
-        "name": "SALMON DONBURI BOWL",
-        "desc": "Fresh Vegetables, Double Black Soy Sauce,\nSesame Sriracha Aioli, Fried Garlic over Rice",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-padthai": {
-        "name": "PAD THAI",
-        "desc": "Choice of Protein, Rice Noodles, Vegetables, Toasted\nPeanuts, Cilantro, Fresh Lime",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-teriyaki": {
-        "name": "CHICKEN TERIYAKI BOWL",
-        "desc": "Marinated Chicken, Fresh Vegetables, Double Black\nSoy Sauce over Rice",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-chicken": {
-        "name": "SUNDECK CHICKEN",
-        "desc": "Broccoli, Carrots, Peppers, Sweet Chili Sauce\nover Rice",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-lomein": {
-        "name": "SUNDECK LO MEIN",
-        "desc": "Yakisoba Noodle, Fresh Vegetables, House Lo Mein\nSauce with Choice of Protein",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-friedrice": {
-        "name": "SUNDECK FRIED RICE",
-        "desc": "Fresh Vegetables, Pickled Carrot and Ginger, Sweet\nDouble Black Soy Sauce, with Choice of Protein",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-curry": {
-        "name": "BANGKOK CHICKEN CURRY",
-        "desc": "Coconut Lemongrass Broth, Fresh Vegetables, Lime,\nSesame Seeds over Rice",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-laab": {
-        "name": "CHILLED PORK LAAB SALAD",
-        "desc": "Marinated Pork, Pickled Cucumber and Onion, Fresh\nRadish, Basil, with Bibb Lettuce Cups",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "wk-special": {
-        "name": "NAME OF DISH",
-        "desc": "Ingredients listed here. Item, Item, Item, Item, Item,\nItem, Item, Item,",
-        "price": "",
-        "special": true,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-chili": {
-        "name": "SUNDECK BEEF CHILI",
-        "desc": "Cheddar, Scallions, Sour Cream",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "BOWL",
-            "price": "$14.25",
-            "size": true
-          },
-          {
-            "name": "CUP",
-            "price": "$8.00",
-            "size": true
-          }
-        ]
-      },
-      "sp-sotd": {
-        "name": "NAME OF DISH",
-        "desc": "Ingredients listed here.",
-        "price": "",
-        "special": true,
-        "badge": "sotd",
-        "hidden": false,
-        "opts": [
-          {
-            "name": "BOWL",
-            "price": "$14.25",
-            "size": true
-          },
-          {
-            "name": "CUP",
-            "price": "$8.00",
-            "size": true
-          }
-        ]
-      },
-      "sp-sotd2": {
-        "name": "NAME OF DISH",
-        "desc": "Ingredients listed here.",
-        "price": "",
-        "special": true,
-        "badge": "sotd",
-        "hidden": false,
-        "opts": [
-          {
-            "name": "BOWL",
-            "price": "$14.25",
-            "size": true
-          },
-          {
-            "name": "CUP",
-            "price": "$8.00",
-            "size": true
-          }
-        ]
-      },
-      "sp-roll": {
-        "name": "BREAD ROLL",
-        "desc": "",
-        "price": "$3.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-potato": {
-        "name": "BAKED POTATO",
-        "desc": "",
-        "price": "$13.00",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "Add Chili",
-            "price": "$5.50",
-            "small": true
-          }
-        ]
-      },
-      "sp-cake": {
-        "name": "CAKE",
-        "desc": "",
-        "price": "$9.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-pie": {
-        "name": "PIE SLICE",
-        "desc": "",
-        "price": "$9.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-cinnamon": {
-        "name": "CINNAMON ROLL",
-        "desc": "",
-        "price": "$9.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-bar": {
-        "name": "DESSERT BAR",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-cookie": {
-        "name": "COOKIE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sp-fruit": {
-        "name": "WHOLE FRUIT",
-        "desc": "",
-        "price": "$3.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g1-double": {
-        "name": "SUNDECK DOUBLE\nCHEESEBURGER*",
-        "desc": "American Cheese, Secret Sauce, Lettuce,\nTomato, Red Onion, Pickle, on a Brioche Bun",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g1-single": {
-        "name": "SINGLE CHEESEBURGER*",
-        "desc": "American Cheese, Secret Sauce, Lettuce,\nTomato, Red Onion, Pickle, on a Brioche Bun",
-        "price": "$19.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g1-veggie": {
-        "name": "MUSHROOM VEGGIE BURGER",
-        "desc": "Shiitake, Quinoa, and Garbanzo Patty, Slaw,\nCrispy Onions, Sesame Aioli, on a Brioche Bun",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g1-fries": {
-        "name": "FRENCH FRIES",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "SIDE",
-            "price": "$6.00",
-            "small": false
-          },
-          {
-            "name": "BASKET",
-            "price": "$10.00",
-            "small": false
-          }
-        ]
-      },
-      "g1-slaw": {
-        "name": "COLESLAW",
-        "desc": "",
-        "price": "$5.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g2-reuben": {
-        "name": "REUBEN",
-        "desc": "Turkey or Beef Pastrami, Gruyere Cheese,\nSauerkraut, Secret Sauce, on Rye",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g2-banhmi": {
-        "name": "PORK BANH MI",
-        "desc": "Hoisin-Glazed Pork Belly, Sesame Aioli,\nSpicy Pickles, Cilantro, on a Baguette",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g2-tuna": {
-        "name": "LINE-CAUGHT\nTUNA MELT",
-        "desc": "House-Made Tuna Salad, Cheddar\nCheese, Tomato, on Multigrain Bread",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g2-chicken": {
-        "name": "GRILLED CHICKEN SANDWICH",
-        "desc": "Grilled Chicken Breast, Aged White Cheddar,\nLettuce, Tomato, Spicy Pepper Jam, on Brioche",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g2-kidsbox": {
-        "name": "KIDS MEAL BOX",
-        "desc": "12 & Under",
-        "price": "$18.25",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-tenders": {
-        "name": "CHICKEN TENDER BASKET",
-        "desc": "Breaded Chicken with French Fries",
-        "price": "$18.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-grilled": {
-        "name": "CLASSIC GRILLED CHEESE",
-        "desc": "With French Fries",
-        "price": "$18.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-triple": {
-        "name": "TRIPLE GRILLED CHEESE",
-        "desc": "Provolone, White Cheddar, Ham, and Smoky Onion Jam, on\nParmesan-Crusted Bread with French Fries",
-        "price": "$25.00",
-        "special": true,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-daily": {
-        "name": "GRILL DAILY",
-        "desc": "Sandwich with French Fries",
-        "price": "$25.00",
-        "special": true,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-wagyu": {
-        "name": "WAGYU HOT DOG",
-        "desc": "",
-        "price": "$12.00",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "Add Chili",
-            "price": "$6.00",
-            "small": true
-          }
-        ]
-      },
-      "g3-kids": {
-        "name": "JR HOT DOG",
-        "desc": "With French Fries",
-        "price": "$12.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "g3-dip": {
-        "name": "FRENCH DIP",
-        "desc": "Roast Prime Rib, Provolone, Horseradish\nCream, on a Hoagie Roll, with Au Jus and\nFrench Fries",
-        "price": "$25.00",
-        "special": true,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-espresso": {
-        "name": "ESPRESSO",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "Single",
-            "price": "$5.50"
-          },
-          {
-            "name": "Double",
-            "price": "$6.50"
-          },
-          {
-            "name": "Triple",
-            "price": "$7.50"
-          }
-        ]
-      },
-      "sd-americano": {
-        "name": "AMERICANO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-latte": {
-        "name": "CAFFÈ LATTE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-cappuccino": {
-        "name": "CAPPUCCINO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-mocha": {
-        "name": "CAFFÈ MOCHA",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-hotchoc": {
-        "name": "HOT CHOCOLATE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-chai": {
-        "name": "CHAI TEA LATTE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-hottea": {
-        "name": "HOT TEA",
-        "desc": "",
-        "price": "$6",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-matcha": {
-        "name": "MATCHA",
-        "desc": "",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-coldbrew": {
-        "name": "COLD BREW",
-        "desc": "",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-nitro": {
-        "name": "NITRO COLD BREW",
-        "desc": "",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-refreshers": {
-        "name": "REFRESHERS",
-        "desc": "Mango | Strawberry\nHibiscus Strawberry | Peach",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-freddo": {
-        "name": "ULLR FREDDO",
-        "desc": "Hot or Iced Americano,\nSpiced Cold Foam",
-        "price": "$8.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-sarti": {
-        "name": "SARTI SPRITZ",
-        "desc": "Sarti Rosa Aperitivo, Prosecco, Fever-Tree Club Soda, Orange",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-aperol": {
-        "name": "APEROL SPRITZ",
-        "desc": "Aperol, Prosecco, Fever-Tree Club Soda, Orange",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-hugo": {
-        "name": "ST-GERMAIN HUGO SPRITZ",
-        "desc": "St-Germain, Prosecco, Fever-Tree Club Soda, Lime, Mint",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-cocoa": {
-        "name": "ULLR NORDIC HOT COCOA",
-        "desc": "Ullr Schnapps, Hot Chocolate, Whipped Cream",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-irish": {
-        "name": "IRISH APRÈS",
-        "desc": "Baileys Irish Cream, Hot Chocolate, Whipped Cream",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-alpen": {
-        "name": "ALPEN GLOW",
-        "desc": "Grand Marnier, Hennessy V.S.O.P. Privilège, Hot Chocolate",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-spritzprice": {
-        "name": "SPRITZES & WARMERS, EVERY DRINK",
-        "desc": "",
-        "price": "$18",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "sd-coldfoam": {
-        "name": "ADD COLD FOAM",
-        "desc": "",
-        "price": "+$1",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      }
-    },
-    "wok": {
-      "price": "$24.00",
-      "closed": false,
-      "slots": [
-        "wk-tonkotsu",
-        "wk-udon",
-        "wk-padthai",
-        "wk-vegan",
-        "wk-salmon",
-        "wk-teriyaki"
-      ],
-      "pool": [
-        "wk-chicken",
-        "wk-lomein",
-        "wk-friedrice",
-        "wk-curry",
-        "wk-laab",
-        "wk-special"
-      ]
-    },
-    "closed": {
-      "msg": "HOT FOOD SERVED AT 11AM"
-    }
+ "sundeck": {
+  "items": {
+   "pz-slice": {
+    "name": "BY THE SLICE",
+    "desc": "",
+    "price": "$10.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "pz-whole": {
+    "name": "WHOLE PIZZA",
+    "desc": "",
+    "price": "$59.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "pz-calzone": {
+    "name": "CALZONE",
+    "desc": "",
+    "price": "$18.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "pz-gf": {
+    "name": "GLUTEN-FREE INDIVIDUAL PIZZA",
+    "desc": "",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-tonkotsu": {
+    "name": "TONKOTSU RAMEN",
+    "desc": "Hoisin Pork Belly, Soft Egg, Bean Sprouts,\nSnap Peas, Scallions",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-vegan": {
+    "name": "SUNDECK VEGAN STIR-FRY",
+    "desc": "Fresh Vegetables, Tempeh, Double Black Soy Sauce\nover Rice",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-udon": {
+    "name": "BEEF UDON NOODLE BOWL",
+    "desc": "Spiced Beef Broth, Sliced Prime Rib,\nFresh Vegetables",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-salmon": {
+    "name": "SALMON DONBURI BOWL",
+    "desc": "Fresh Vegetables, Double Black Soy Sauce,\nSesame Sriracha Aioli, Fried Garlic over Rice",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-padthai": {
+    "name": "PAD THAI",
+    "desc": "Choice of Protein, Rice Noodles, Vegetables, Toasted\nPeanuts, Cilantro, Fresh Lime",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-teriyaki": {
+    "name": "CHICKEN TERIYAKI BOWL",
+    "desc": "Marinated Chicken, Fresh Vegetables, Double Black\nSoy Sauce over Rice",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-chicken": {
+    "name": "SUNDECK CHICKEN",
+    "desc": "Broccoli, Carrots, Peppers, Sweet Chili Sauce\nover Rice",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-lomein": {
+    "name": "SUNDECK LO MEIN",
+    "desc": "Yakisoba Noodle, Fresh Vegetables, House Lo Mein\nSauce with Choice of Protein",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-friedrice": {
+    "name": "SUNDECK FRIED RICE",
+    "desc": "Fresh Vegetables, Pickled Carrot and Ginger, Sweet\nDouble Black Soy Sauce, with Choice of Protein",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-curry": {
+    "name": "BANGKOK CHICKEN CURRY",
+    "desc": "Coconut Lemongrass Broth, Fresh Vegetables, Lime,\nSesame Seeds over Rice",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-laab": {
+    "name": "CHILLED PORK LAAB SALAD",
+    "desc": "Marinated Pork, Pickled Cucumber and Onion, Fresh\nRadish, Basil, with Bibb Lettuce Cups",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "wk-special": {
+    "name": "NAME OF DISH",
+    "desc": "Ingredients listed here. Item, Item, Item, Item, Item,\nItem, Item, Item,",
+    "price": "",
+    "special": true,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-chili": {
+    "name": "SUNDECK BEEF CHILI",
+    "desc": "Cheddar, Scallions, Sour Cream",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "BOWL",
+      "price": "$14.25",
+      "size": true
+     },
+     {
+      "name": "CUP",
+      "price": "$8.00",
+      "size": true
+     }
+    ]
+   },
+   "sp-sotd": {
+    "name": "NAME OF DISH",
+    "desc": "Ingredients listed here.",
+    "price": "",
+    "special": true,
+    "badge": "sotd",
+    "hidden": false,
+    "opts": [
+     {
+      "name": "BOWL",
+      "price": "$14.25",
+      "size": true
+     },
+     {
+      "name": "CUP",
+      "price": "$8.00",
+      "size": true
+     }
+    ]
+   },
+   "sp-sotd2": {
+    "name": "NAME OF DISH",
+    "desc": "Ingredients listed here.",
+    "price": "",
+    "special": true,
+    "badge": "sotd",
+    "hidden": false,
+    "opts": [
+     {
+      "name": "BOWL",
+      "price": "$14.25",
+      "size": true
+     },
+     {
+      "name": "CUP",
+      "price": "$8.00",
+      "size": true
+     }
+    ]
+   },
+   "sp-roll": {
+    "name": "BREAD ROLL",
+    "desc": "",
+    "price": "$3.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-potato": {
+    "name": "BAKED POTATO",
+    "desc": "",
+    "price": "$13.00",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "Add Chili",
+      "price": "$5.50",
+      "small": true
+     }
+    ]
+   },
+   "sp-cake": {
+    "name": "CAKE",
+    "desc": "",
+    "price": "$9.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-pie": {
+    "name": "PIE SLICE",
+    "desc": "",
+    "price": "$9.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-cinnamon": {
+    "name": "CINNAMON ROLL",
+    "desc": "",
+    "price": "$9.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-bar": {
+    "name": "DESSERT BAR",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-cookie": {
+    "name": "COOKIE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sp-fruit": {
+    "name": "WHOLE FRUIT",
+    "desc": "",
+    "price": "$3.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g1-double": {
+    "name": "SUNDECK DOUBLE\nCHEESEBURGER*",
+    "desc": "American Cheese, Secret Sauce, Lettuce,\nTomato, Red Onion, Pickle, on a Brioche Bun",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g1-single": {
+    "name": "SINGLE CHEESEBURGER*",
+    "desc": "American Cheese, Secret Sauce, Lettuce,\nTomato, Red Onion, Pickle, on a Brioche Bun",
+    "price": "$19.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g1-veggie": {
+    "name": "MUSHROOM VEGGIE BURGER",
+    "desc": "Shiitake, Quinoa, and Garbanzo Patty, Slaw,\nCrispy Onions, Sesame Aioli, on a Brioche Bun",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g1-fries": {
+    "name": "FRENCH FRIES",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "SIDE",
+      "price": "$6.00",
+      "small": false
+     },
+     {
+      "name": "BASKET",
+      "price": "$10.00",
+      "small": false
+     }
+    ]
+   },
+   "g1-slaw": {
+    "name": "COLESLAW",
+    "desc": "",
+    "price": "$5.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g2-reuben": {
+    "name": "REUBEN",
+    "desc": "Turkey or Beef Pastrami, Gruyere Cheese,\nSauerkraut, Secret Sauce, on Rye",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g2-banhmi": {
+    "name": "PORK BANH MI",
+    "desc": "Hoisin-Glazed Pork Belly, Sesame Aioli,\nSpicy Pickles, Cilantro, on a Baguette",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g2-tuna": {
+    "name": "LINE-CAUGHT\nTUNA MELT",
+    "desc": "House-Made Tuna Salad, Cheddar\nCheese, Tomato, on Multigrain Bread",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g2-chicken": {
+    "name": "GRILLED CHICKEN SANDWICH",
+    "desc": "Grilled Chicken Breast, Aged White Cheddar,\nLettuce, Tomato, Spicy Pepper Jam, on Brioche",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g2-kidsbox": {
+    "name": "KIDS MEAL BOX",
+    "desc": "12 & Under",
+    "price": "$18.25",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-tenders": {
+    "name": "CHICKEN TENDER BASKET",
+    "desc": "Breaded Chicken with French Fries",
+    "price": "$18.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-grilled": {
+    "name": "CLASSIC GRILLED CHEESE",
+    "desc": "With French Fries",
+    "price": "$18.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-triple": {
+    "name": "TRIPLE GRILLED CHEESE",
+    "desc": "Provolone, White Cheddar, Ham, and Smoky Onion Jam, on\nParmesan-Crusted Bread with French Fries",
+    "price": "$25.00",
+    "special": true,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-daily": {
+    "name": "GRILL DAILY",
+    "desc": "Sandwich with French Fries",
+    "price": "$25.00",
+    "special": true,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-wagyu": {
+    "name": "WAGYU HOT DOG",
+    "desc": "",
+    "price": "$12.00",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "Add Chili",
+      "price": "$6.00",
+      "small": true
+     }
+    ]
+   },
+   "g3-kids": {
+    "name": "JR HOT DOG",
+    "desc": "With French Fries",
+    "price": "$12.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "g3-dip": {
+    "name": "FRENCH DIP",
+    "desc": "Roast Prime Rib, Provolone, Horseradish\nCream, on a Hoagie Roll, with Au Jus and\nFrench Fries",
+    "price": "$25.00",
+    "special": true,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-espresso": {
+    "name": "ESPRESSO",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "Single",
+      "price": "$5.50"
+     },
+     {
+      "name": "Double",
+      "price": "$6.50"
+     },
+     {
+      "name": "Triple",
+      "price": "$7.50"
+     }
+    ]
+   },
+   "sd-americano": {
+    "name": "AMERICANO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-latte": {
+    "name": "CAFFÈ LATTE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-cappuccino": {
+    "name": "CAPPUCCINO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-mocha": {
+    "name": "CAFFÈ MOCHA",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-hotchoc": {
+    "name": "HOT CHOCOLATE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-chai": {
+    "name": "CHAI TEA LATTE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-hottea": {
+    "name": "HOT TEA",
+    "desc": "",
+    "price": "$6",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-matcha": {
+    "name": "MATCHA",
+    "desc": "",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-coldbrew": {
+    "name": "COLD BREW",
+    "desc": "",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-nitro": {
+    "name": "NITRO COLD BREW",
+    "desc": "",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-refreshers": {
+    "name": "REFRESHERS",
+    "desc": "Mango | Strawberry\nHibiscus Strawberry | Peach",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-freddo": {
+    "name": "ULLR FREDDO",
+    "desc": "Hot or Iced Americano,\nSpiced Cold Foam",
+    "price": "$8.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-sarti": {
+    "name": "SARTI SPRITZ",
+    "desc": "Sarti Rosa Aperitivo, Prosecco, Fever-Tree Club Soda, Orange",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-aperol": {
+    "name": "APEROL SPRITZ",
+    "desc": "Aperol, Prosecco, Fever-Tree Club Soda, Orange",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-hugo": {
+    "name": "ST-GERMAIN HUGO SPRITZ",
+    "desc": "St-Germain, Prosecco, Fever-Tree Club Soda, Lime, Mint",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-cocoa": {
+    "name": "ULLR NORDIC HOT COCOA",
+    "desc": "Ullr Schnapps, Hot Chocolate, Whipped Cream",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-irish": {
+    "name": "IRISH APRÈS",
+    "desc": "Baileys Irish Cream, Hot Chocolate, Whipped Cream",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-alpen": {
+    "name": "ALPEN GLOW",
+    "desc": "Grand Marnier, Hennessy V.S.O.P. Privilège, Hot Chocolate",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-spritzprice": {
+    "name": "SPRITZES & WARMERS, EVERY DRINK",
+    "desc": "",
+    "price": "$18",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "sd-coldfoam": {
+    "name": "ADD COLD FOAM",
+    "desc": "",
+    "price": "+$1",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   }
   },
-  "ullrhof": {
-    "items": {
-      "uh-classic": {
-        "name": "ULLRHOF CLASSIC DOUBLE*",
-        "desc": "Double patty, double American cheese,\nbacon, kosher pickle slice, LTO, special sauce",
-        "price": "$24",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-combo": {
-        "name": "ULLR COMBO*",
-        "desc": "Ullrhof classic double, fries, vanilla or\nchocolate shake, or fountain drink",
-        "price": "$29",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-freefall": {
-        "name": "FREEFALL DOUBLE*",
-        "desc": "Double patty, double pepperjack cheese\ngriddled onion, Pueblo pork green chile",
-        "price": "$24",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-longshot": {
-        "name": "LONG SHOT*",
-        "desc": "Double patty, beef short rib, Brunson bacon, all\nfour cheeses, onion rings, fried pickle chips,\nspecial sauce (meant for sharing)",
-        "price": "$38",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-sheer": {
-        "name": "SHEER BLISS*",
-        "desc": "Blackened mahi mahi, mango habenero\nsalsa, coconut slaw",
-        "price": "$23",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-sneaky": {
-        "name": "SNEAKY'S",
-        "desc": "Portobello burger, basil mayo, arugula,\nfontina cheese, grilled veggies",
-        "price": "$23",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-jack": {
-        "name": "JACK OF HEARTS",
-        "desc": "Grilled or fried chicken breast, LTO, Brunson\nbacon, pepperjack cheese, ranchocado sauce",
-        "price": "$23",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-kidsgc": {
-        "name": "KIDS GRILLED CHEESE",
-        "desc": "Texas toast",
-        "price": "$10",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-swaps": {
-        "name": "FRESH SWAPS (yellow box)",
-        "desc": "Make it a veggie patty or a lettuce bun!",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-tendies": {
-        "name": "TENDIES & FRIES",
-        "desc": "Tossed in Ullr-Q sauce or plain",
-        "price": "$19",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-maxpark": {
-        "name": "MAX PARK",
-        "desc": "Popcorn chicken and waffle skyscraper,\nhot local honey, scallions",
-        "price": "$18",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-fries": {
-        "name": "FRIES",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-sweetfries": {
-        "name": "SWEET POTATO FRIES",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-curds": {
-        "name": "WISCO CHEESE CURDS",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-rings": {
-        "name": "ONION RINGS",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-shishitos": {
-        "name": "BLISTERED SHISHITOS",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-pickles": {
-        "name": "FRIED PICKLE CHIPS",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-truffle": {
-        "name": "TRUFFLE",
-        "desc": "Truffle aioli & parmesan",
-        "price": "$5",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-loaded": {
-        "name": "LOADED",
-        "desc": "Pueblo pork green chili, bacon,\nscallions, cheddar",
-        "price": "$7",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-sauces": {
-        "name": "SAUCES",
-        "desc": "Honey-dijon, ranch, Ullr-Q sauce",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-kidsbox": {
-        "name": "KIDS MEAL BOX",
-        "desc": "Choose 1: burger*, chicken tenders, grilled cheese\nChoose 1: milk, apple juice, fruit punch\nServed with: fries, veggies & dip, healthy treat",
-        "price": "$18.25",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-caesar": {
-        "name": "ULLRHOF CAESAR",
-        "desc": "Romaine, kale, brioche croutons, parmesan",
-        "price": "$16",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-winter": {
-        "name": "WINTER GREENS",
-        "desc": "Kale, shaved brussels, broccoli, cabbage,\nspiced pepitas, honey mustard vinaigrette",
-        "price": "$16",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-protein": {
-        "name": "+ PROTEIN",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": [
-          {
-            "name": "Grilled chicken",
-            "price": "+$8"
-          },
-          {
-            "name": "Grilled mahi mahi",
-            "price": "+$11"
-          }
-        ]
-      },
-      "uh-greenchili": {
-        "name": "PORK GREEN CHILI",
-        "desc": "",
-        "price": "$14",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-beefchili": {
-        "name": "BEEF & BEAN CHILI",
-        "desc": "",
-        "price": "$14",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-veggie": {
-        "name": "ROTATING VEGGIE",
-        "desc": "",
-        "price": "$14",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-shakes": {
-        "name": "AVALANCHE SHAKES",
-        "desc": "Cookies and cream, peanut butter cup, birthday\ncake, vanilla, chocolate",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "uh-cookies": {
-        "name": "COOKIES",
-        "desc": "White chocolate macadamia, double chocolate,\noatmeal raisin, GF chocolate chunk,\nGF snickerdoodle",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-chicago": {
-        "name": "CHICAGO-STYLE JUMBO CHAR DOG",
-        "desc": "Mustard, onions, relish, pickles,\ntomato, sport pepper, celery salt",
-        "price": "$15",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-brat": {
-        "name": "SHEBOYGAN BRATWURST",
-        "desc": "Whole grain mustard, sauerkraut",
-        "price": "$15",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-apple": {
-        "name": "CHICKEN APPLE SAUSAGE",
-        "desc": "Giardiniera, honey mustard",
-        "price": "$15",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-minidogs": {
-        "name": "BOX OF MINI DOGS",
-        "desc": "Tossed in sweet Ullr-Q sauce",
-        "price": "$15",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-chips": {
-        "name": "CHICAGO STYLE VINEGAR CHIPS",
-        "desc": "Ullr-Q, blue cheese dip, or\nhorseradish cream",
-        "price": "$8",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-doughnuts": {
-        "name": "HOT! DOUGHNUTS",
-        "desc": "Cinnamon sugar, cinnamon\nroll glaze, royal icing",
-        "price": "$10",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-beer": {
-        "name": "CANNED BEER",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-cider": {
-        "name": "HARD CIDER",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-seltzer": {
-        "name": "HARD SELTZER",
-        "desc": "",
-        "price": "$14",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-draft": {
-        "name": "DRAFT BEER",
-        "desc": "",
-        "price": "$9",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-soda": {
-        "name": "CANNED SODA",
-        "desc": "",
-        "price": "$5",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "ug-na": {
-        "name": "N/A BEVERAGE",
-        "desc": "",
-        "price": "$6.75",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "um-single": {
-        "name": "ESPRESSO SINGLE",
-        "desc": "",
-        "price": "$6.25",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-double": {
-        "name": "ESPRESSO DOUBLE",
-        "desc": "",
-        "price": "$7.00",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-americano": {
-        "name": "AMERICANO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-macchiato": {
-        "name": "MACCHIATO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-cortado": {
-        "name": "CORTADO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-flatwhite": {
-        "name": "FLAT WHITE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-cappuccino": {
-        "name": "CAPPUCCINO",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-latte": {
-        "name": "LATTE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-specialty": {
-        "name": "SPECIALTY LATTE",
-        "desc": "",
-        "price": "$8.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-chai": {
-        "name": "CHAI LATTE",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-mocha": {
-        "name": "MOCHA",
-        "desc": "",
-        "price": "$5.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-tea": {
-        "name": "HOT TEA",
-        "desc": "",
-        "price": "$5.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-cocoa": {
-        "name": "HOT COCOA",
-        "desc": "",
-        "price": "$5.75",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-sipping": {
-        "name": "ITALIAN SIPPING CHOCOLATE",
-        "desc": "",
-        "price": "$9.00",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-hot": {
-        "name": "HOT COFFEE",
-        "desc": "",
-        "price": "$5.75",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-iced": {
-        "name": "ICED COFFEE",
-        "desc": "",
-        "price": "$5.75",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-freddo": {
-        "name": "ULLR FREDDO",
-        "desc": "Hot or iced Americano\ntopped with spiced\ncold foam",
-        "price": "$8.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "um-cooler": {
-        "name": "ULLR COOLER",
-        "desc": "Spike any drink with the\nUllr Nordic Libation",
-        "price": "+$6.00",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-croissant": {
-        "name": "CROISSANT",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-chococroissant": {
-        "name": "CHOCOLATE CROISSANT",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-muffin": {
-        "name": "MUFFIN",
-        "desc": "",
-        "price": "$6.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-cinnamon": {
-        "name": "CINNAMON ROLL",
-        "desc": "",
-        "price": "$9.00",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-scone": {
-        "name": "SCONE",
-        "desc": "",
-        "price": "$6.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-quiche": {
-        "name": "QUICHE MUFFIN",
-        "desc": "",
-        "price": "$6.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-bagel": {
-        "name": "BAGEL with cream cheese or butter",
-        "desc": "",
-        "price": "$7.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      },
-      "up-choicebread": {
-        "name": "CHOICE OF: CROISSANT | BAGEL",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "up-choicemeat": {
-        "name": "CHOICE OF: HAM | BACON | NONE",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "up-add": {
-        "name": "ADD: CHEESE | EGG",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "up-sandwich": {
-        "name": "BREAKFAST SANDWICHES",
-        "desc": "",
-        "price": "$12.50",
-        "special": false,
-        "hidden": false,
-        "opts": [],
-        "pv": "20261207"
-      }
-    },
-    "wok": {
-      "price": "",
-      "closed": false,
-      "closedText": "",
-      "slots": [],
-      "pool": []
-    },
-    "closed": {
-      "msg": "KITCHEN OPENS AT 11AM"
-    }
+  "wok": {
+   "price": "$24.00",
+   "closed": false,
+   "slots": [
+    "wk-tonkotsu",
+    "wk-udon",
+    "wk-padthai",
+    "wk-vegan",
+    "wk-salmon",
+    "wk-teriyaki"
+   ],
+   "pool": [
+    "wk-chicken",
+    "wk-lomein",
+    "wk-friedrice",
+    "wk-curry",
+    "wk-laab",
+    "wk-special"
+   ]
   },
-  "merrygoround": {
-    "items": {
-      "mg-tacoshells": {
-        "name": "Taco Shells",
-        "desc": "",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-burrito": {
-        "name": "Burrito Wrap",
-        "desc": "",
-        "price": "$23.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-shredder": {
-        "name": "The Shredder",
-        "desc": "Rice, Beans, Queso, Shredded Cheddar,\nLettuce, Pico, Guacamole, Sour Cream",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-gaper": {
-        "name": "The Gaper",
-        "desc": "Shredded Cheddar, Lettuce,\nPico, Guacamole, Sour Cream",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-t-asada": {
-        "name": "Carne Asada*",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-t-pork": {
-        "name": "Pork Green Chili",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-t-pastor": {
-        "name": "Chicken Al Pastor",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-t-pescado": {
-        "name": "Pescado Del Dia*",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-liftie": {
-        "name": "The Liftie",
-        "desc": "Rice, Beans, Sweet Potatoes, Calabacitas, Peppers and\nOnions, Shredded Cheddar, Street Corn Salad, Baja Sauce",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-ripper": {
-        "name": "The Ripper",
-        "desc": "Rice, Beans, Queso, Cabbage Salad, CIlantro, Cotija,\nGuacamole, Scallions, Chipotle Crema",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-jibber": {
-        "name": "The Jibber (orange box)",
-        "desc": "Vegan Chorizo, Rice, Beans, Shredded Lettuce, Pico De Gallo,\nFresh Jalapeno, Black Olives, Diced Onion, Tajin Vinnaigrette",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-yardsale": {
-        "name": "The Yard Sale",
-        "desc": "Romaine, Sweet Potatoes, Calabacitas, Cabbage Salad,\nJalapenos, Pico De Gallo, Tajin Vinnaigrette",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-knuckle": {
-        "name": "The Knuckle Dragger",
-        "desc": "Romaine, Field Greens, Carne Asada, Shredded Cheddar,\nStreet Corn Salad, Pico De Gallo, Cotija, Baja Dressing,\nGuacamole",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-groomer": {
-        "name": "The Groomer",
-        "desc": "Romaine, Field Greens, Radish, Pickled Onion, Black Olives,\nShredded Cheddar, Ranch",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-b-asada": {
-        "name": "Carne Asada*",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-b-pork": {
-        "name": "Pork Green Chili",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-b-pastor": {
-        "name": "Chicken Al Pastor",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-b-pescado": {
-        "name": "Pescado Del Dia*",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-bowlprice": {
-        "name": "EVERY BOWL",
-        "desc": "",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-saladprice": {
-        "name": "EVERY SALAD",
-        "desc": "",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-gnar": {
-        "name": "The Gnar Nachos",
-        "desc": "Chips, Queso, Pico, Guacamole, Olives,\nSour Cream, Shredded Lettuce,\nScallions, Jalapenos, Limes",
-        "price": "$22.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-platter": {
-        "name": "The Platter",
-        "desc": "Rice, Beans, Cabbage Salad,\nGuacamole, Pico, Sour Cream",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-gromet": {
-        "name": "The Gromet Nachos",
-        "desc": "Chips, Queso, Pico",
-        "price": "$10.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-churros": {
-        "name": "Warm Churros",
-        "desc": "",
-        "price": "$10.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-s-asada": {
-        "name": "Carne Asada*",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-s-pork": {
-        "name": "Pork Green Chili",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-s-pastor": {
-        "name": "Chicken Al Pastor",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-jerry": {
-        "name": "The Jerry*",
-        "desc": "MGR's Bacon Double, Two Patties, American Cheese,\nSmoked Bacon, MGR Sauce, Lettuce, Tomato, Onion, Pickles",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-parkrat": {
-        "name": "The Park Rat*",
-        "desc": "Fried Buffalo Chicken Cutlet, American Cheese,\nBlue Cheese Sauce, Lettuce, Tomato, Onion, Pickles",
-        "price": "$23.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-slopper": {
-        "name": "The Slopper*",
-        "desc": "Double Patty, American Cheese, Lettuce, Tomato,\nOnion, Pickles, Guacamole, Pork Green Chili",
-        "price": "$23.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-snorkle": {
-        "name": "The Snorkle (orange box)",
-        "desc": "Torta, Refried Beans,\nGuacamole, Pico De Gallo,\nCabbage Salad, Cotija, Lime",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-hotdog": {
-        "name": "Hot Dog",
-        "desc": "",
-        "price": "$11.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-grilledcheese": {
-        "name": "Grilled Cheese",
-        "desc": "",
-        "price": "$9.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-tenders": {
-        "name": "Chicken Tenders & Fries",
-        "desc": "",
-        "price": "$18.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-fries": {
-        "name": "Fries",
-        "desc": "",
-        "price": "$8.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-kidsbox": {
-        "name": "KIDS MEAL BOX",
-        "desc": "",
-        "price": "$18.25",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-cheese": {
-        "name": "Cheese",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-pepperoni": {
-        "name": "Pepperoni",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-veggie": {
-        "name": "Veggie",
-        "desc": "",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-pesto": {
-        "name": "Pesto Margherita",
-        "desc": "Basil Pesto, Roasted Tomato",
-        "price": "",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-gf": {
-        "name": "Gluten Free Individual Pizza",
-        "desc": "",
-        "price": "$24.00",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      },
-      "mg-slice": {
-        "name": "BY THE SLICE, EVERY PIZZA",
-        "desc": "",
-        "price": "$10.50",
-        "special": false,
-        "hidden": false,
-        "opts": []
-      }
-    },
-    "wok": {
-      "price": "",
-      "closed": false,
-      "closedText": "",
-      "slots": [],
-      "pool": []
-    },
-    "closed": {
-      "msg": "HOT FOOD SERVED AT 11AM"
-    }
+  "closed": {
+   "msg": "HOT FOOD SERVED AT 11AM"
   }
+ },
+ "ullrhof": {
+  "items": {
+   "uh-classic": {
+    "name": "ULLRHOF CLASSIC DOUBLE*",
+    "desc": "Double patty, double American cheese,\nbacon, kosher pickle slice, LTO, special sauce",
+    "price": "$24",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-combo": {
+    "name": "ULLR COMBO*",
+    "desc": "Ullrhof classic double, fries, vanilla or\nchocolate shake, or fountain drink",
+    "price": "$29",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-freefall": {
+    "name": "FREEFALL DOUBLE*",
+    "desc": "Double patty, double pepperjack cheese\ngriddled onion, Pueblo pork green chile",
+    "price": "$24",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-longshot": {
+    "name": "LONG SHOT*",
+    "desc": "Double patty, beef short rib, Brunson bacon, all\nfour cheeses, onion rings, fried pickle chips,\nspecial sauce (meant for sharing)",
+    "price": "$38",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-sheer": {
+    "name": "SHEER BLISS*",
+    "desc": "Blackened mahi mahi, mango habenero\nsalsa, coconut slaw",
+    "price": "$23",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-sneaky": {
+    "name": "SNEAKY'S",
+    "desc": "Portobello burger, basil mayo, arugula,\nfontina cheese, grilled veggies",
+    "price": "$23",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-jack": {
+    "name": "JACK OF HEARTS",
+    "desc": "Grilled or fried chicken breast, LTO, Brunson\nbacon, pepperjack cheese, ranchocado sauce",
+    "price": "$23",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-kidsgc": {
+    "name": "KIDS GRILLED CHEESE",
+    "desc": "Texas toast",
+    "price": "$10",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-swaps": {
+    "name": "FRESH SWAPS (yellow box)",
+    "desc": "Make it a veggie patty or a lettuce bun!",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-tendies": {
+    "name": "TENDIES & FRIES",
+    "desc": "Tossed in Ullr-Q sauce or plain",
+    "price": "$19",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-maxpark": {
+    "name": "MAX PARK",
+    "desc": "Popcorn chicken and waffle skyscraper,\nhot local honey, scallions",
+    "price": "$18",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-fries": {
+    "name": "FRIES",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-sweetfries": {
+    "name": "SWEET POTATO FRIES",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-curds": {
+    "name": "WISCO CHEESE CURDS",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-rings": {
+    "name": "ONION RINGS",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-shishitos": {
+    "name": "BLISTERED SHISHITOS",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-pickles": {
+    "name": "FRIED PICKLE CHIPS",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-truffle": {
+    "name": "TRUFFLE",
+    "desc": "Truffle aioli & parmesan",
+    "price": "$5",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-loaded": {
+    "name": "LOADED",
+    "desc": "Pueblo pork green chili, bacon,\nscallions, cheddar",
+    "price": "$7",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-sauces": {
+    "name": "SAUCES",
+    "desc": "Honey-dijon, ranch, Ullr-Q sauce",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-kidsbox": {
+    "name": "KIDS MEAL BOX",
+    "desc": "Choose 1: burger*, chicken tenders, grilled cheese\nChoose 1: milk, apple juice, fruit punch\nServed with: fries, veggies & dip, healthy treat",
+    "price": "$18.25",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-caesar": {
+    "name": "ULLRHOF CAESAR",
+    "desc": "Romaine, kale, brioche croutons, parmesan",
+    "price": "$16",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-winter": {
+    "name": "WINTER GREENS",
+    "desc": "Kale, shaved brussels, broccoli, cabbage,\nspiced pepitas, honey mustard vinaigrette",
+    "price": "$16",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-protein": {
+    "name": "+ PROTEIN",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": [
+     {
+      "name": "Grilled chicken",
+      "price": "+$8"
+     },
+     {
+      "name": "Grilled mahi mahi",
+      "price": "+$11"
+     }
+    ]
+   },
+   "uh-greenchili": {
+    "name": "PORK GREEN CHILI",
+    "desc": "",
+    "price": "$14",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-beefchili": {
+    "name": "BEEF & BEAN CHILI",
+    "desc": "",
+    "price": "$14",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-veggie": {
+    "name": "ROTATING VEGGIE",
+    "desc": "",
+    "price": "$14",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-shakes": {
+    "name": "AVALANCHE SHAKES",
+    "desc": "Cookies and cream, peanut butter cup, birthday\ncake, vanilla, chocolate",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "uh-cookies": {
+    "name": "COOKIES",
+    "desc": "White chocolate macadamia, double chocolate,\noatmeal raisin, GF chocolate chunk,\nGF snickerdoodle",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-chicago": {
+    "name": "CHICAGO-STYLE JUMBO CHAR DOG",
+    "desc": "Mustard, onions, relish, pickles,\ntomato, sport pepper, celery salt",
+    "price": "$15",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-brat": {
+    "name": "SHEBOYGAN BRATWURST",
+    "desc": "Whole grain mustard, sauerkraut",
+    "price": "$15",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-apple": {
+    "name": "CHICKEN APPLE SAUSAGE",
+    "desc": "Giardiniera, honey mustard",
+    "price": "$15",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-minidogs": {
+    "name": "BOX OF MINI DOGS",
+    "desc": "Tossed in sweet Ullr-Q sauce",
+    "price": "$15",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-chips": {
+    "name": "CHICAGO STYLE VINEGAR CHIPS",
+    "desc": "Ullr-Q, blue cheese dip, or\nhorseradish cream",
+    "price": "$8",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-doughnuts": {
+    "name": "HOT! DOUGHNUTS",
+    "desc": "Cinnamon sugar, cinnamon\nroll glaze, royal icing",
+    "price": "$10",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-beer": {
+    "name": "CANNED BEER",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-cider": {
+    "name": "HARD CIDER",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-seltzer": {
+    "name": "HARD SELTZER",
+    "desc": "",
+    "price": "$14",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-draft": {
+    "name": "DRAFT BEER",
+    "desc": "",
+    "price": "$9",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-soda": {
+    "name": "CANNED SODA",
+    "desc": "",
+    "price": "$5",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "ug-na": {
+    "name": "N/A BEVERAGE",
+    "desc": "",
+    "price": "$6.75",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "um-single": {
+    "name": "ESPRESSO SINGLE",
+    "desc": "",
+    "price": "$5.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-double": {
+    "name": "ESPRESSO DOUBLE",
+    "desc": "",
+    "price": "$6.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-americano": {
+    "name": "AMERICANO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-macchiato": {
+    "name": "MACCHIATO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-cortado": {
+    "name": "CORTADO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-flatwhite": {
+    "name": "FLAT WHITE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-cappuccino": {
+    "name": "CAPPUCCINO",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-latte": {
+    "name": "LATTE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-chai": {
+    "name": "CHAI LATTE",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-mocha": {
+    "name": "MOCHA",
+    "desc": "",
+    "price": "$5.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-tea": {
+    "name": "HOT TEA",
+    "desc": "",
+    "price": "$5.75",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-cocoa": {
+    "name": "HOT COCOA",
+    "desc": "",
+    "price": "$5.75",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-sipping": {
+    "name": "ITALIAN SIPPING CHOCOLATE",
+    "desc": "",
+    "price": "$9.00",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-hot": {
+    "name": "HOT COFFEE",
+    "desc": "",
+    "price": "$5.75",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-iced": {
+    "name": "ICED COFFEE",
+    "desc": "",
+    "price": "$5.75",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-freddo": {
+    "name": "ULLR FREDDO",
+    "desc": "Hot or iced Americano\ntopped with spiced\ncold foam",
+    "price": "$8.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-cooler": {
+    "name": "ULLR COOLER",
+    "desc": "Spike any drink with the\nUllr Nordic Libation",
+    "price": "+$6.00",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-croissant": {
+    "name": "CROISSANT",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-chococroissant": {
+    "name": "CHOCOLATE CROISSANT",
+    "desc": "",
+    "price": "$3.00",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-muffin": {
+    "name": "MUFFIN",
+    "desc": "",
+    "price": "$6.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-cinnamon": {
+    "name": "CINNAMON ROLL",
+    "desc": "",
+    "price": "$9.00",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-scone": {
+    "name": "SCONE",
+    "desc": "",
+    "price": "$6.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-quiche": {
+    "name": "QUICHE MUFFIN",
+    "desc": "",
+    "price": "$6.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-bagel": {
+    "name": "BAGEL with cream cheese or butter",
+    "desc": "",
+    "price": "$7.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "up-choicebread": {
+    "name": "CHOICE OF: CROISSANT | BAGEL",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "up-choicemeat": {
+    "name": "CHOICE OF: HAM | BACON | NONE",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "up-sandwich": {
+    "name": "EGG & CHEESE BREAKFAST SANDWICHES",
+    "desc": "",
+    "price": "$12.50",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   },
+   "um-syrup": {
+    "name": "ADD FLAVORED SYRUP",
+    "desc": "",
+    "price": "+ $1",
+    "special": false,
+    "hidden": false,
+    "opts": [],
+    "pv": "20261209"
+   }
+  },
+  "wok": {
+   "price": "",
+   "closed": false,
+   "closedText": "",
+   "slots": [],
+   "pool": []
+  },
+  "closed": {
+   "msg": "KITCHEN OPENS AT 11AM"
+  }
+ },
+ "merrygoround": {
+  "items": {
+   "mg-tacoshells": {
+    "name": "Taco Shells",
+    "desc": "",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-burrito": {
+    "name": "Burrito Wrap",
+    "desc": "",
+    "price": "$23.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-shredder": {
+    "name": "The Shredder",
+    "desc": "Rice, Beans, Queso, Shredded Cheddar,\nLettuce, Pico, Guacamole, Sour Cream",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-gaper": {
+    "name": "The Gaper",
+    "desc": "Shredded Cheddar, Lettuce,\nPico, Guacamole, Sour Cream",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-t-asada": {
+    "name": "Carne Asada*",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-t-pork": {
+    "name": "Pork Green Chili",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-t-pastor": {
+    "name": "Chicken Al Pastor",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-t-pescado": {
+    "name": "Pescado Del Dia*",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-liftie": {
+    "name": "The Liftie",
+    "desc": "Rice, Beans, Sweet Potatoes, Calabacitas, Peppers and\nOnions, Shredded Cheddar, Street Corn Salad, Baja Sauce",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-ripper": {
+    "name": "The Ripper",
+    "desc": "Rice, Beans, Queso, Cabbage Salad, CIlantro, Cotija,\nGuacamole, Scallions, Chipotle Crema",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-jibber": {
+    "name": "The Jibber (orange box)",
+    "desc": "Vegan Chorizo, Rice, Beans, Shredded Lettuce, Pico De Gallo,\nFresh Jalapeno, Black Olives, Diced Onion, Tajin Vinnaigrette",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-yardsale": {
+    "name": "The Yard Sale",
+    "desc": "Romaine, Sweet Potatoes, Calabacitas, Cabbage Salad,\nJalapenos, Pico De Gallo, Tajin Vinnaigrette",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-knuckle": {
+    "name": "The Knuckle Dragger",
+    "desc": "Romaine, Field Greens, Carne Asada, Shredded Cheddar,\nStreet Corn Salad, Pico De Gallo, Cotija, Baja Dressing,\nGuacamole",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-groomer": {
+    "name": "The Groomer",
+    "desc": "Romaine, Field Greens, Radish, Pickled Onion, Black Olives,\nShredded Cheddar, Ranch",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-b-asada": {
+    "name": "Carne Asada*",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-b-pork": {
+    "name": "Pork Green Chili",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-b-pastor": {
+    "name": "Chicken Al Pastor",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-b-pescado": {
+    "name": "Pescado Del Dia*",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-bowlprice": {
+    "name": "EVERY BOWL",
+    "desc": "",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-saladprice": {
+    "name": "EVERY SALAD",
+    "desc": "",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-gnar": {
+    "name": "The Gnar Nachos",
+    "desc": "Chips, Queso, Pico, Guacamole, Olives,\nSour Cream, Shredded Lettuce,\nScallions, Jalapenos, Limes",
+    "price": "$22.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-platter": {
+    "name": "The Platter",
+    "desc": "Rice, Beans, Cabbage Salad,\nGuacamole, Pico, Sour Cream",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-gromet": {
+    "name": "The Gromet Nachos",
+    "desc": "Chips, Queso, Pico",
+    "price": "$10.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-churros": {
+    "name": "Warm Churros",
+    "desc": "",
+    "price": "$10.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-s-asada": {
+    "name": "Carne Asada*",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-s-pork": {
+    "name": "Pork Green Chili",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-s-pastor": {
+    "name": "Chicken Al Pastor",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-jerry": {
+    "name": "The Jerry*",
+    "desc": "MGR's Bacon Double, Two Patties, American Cheese,\nSmoked Bacon, MGR Sauce, Lettuce, Tomato, Onion, Pickles",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-parkrat": {
+    "name": "The Park Rat*",
+    "desc": "Fried Buffalo Chicken Cutlet, American Cheese,\nBlue Cheese Sauce, Lettuce, Tomato, Onion, Pickles",
+    "price": "$23.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-slopper": {
+    "name": "The Slopper*",
+    "desc": "Double Patty, American Cheese, Lettuce, Tomato,\nOnion, Pickles, Guacamole, Pork Green Chili",
+    "price": "$23.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-snorkle": {
+    "name": "The Snorkle (orange box)",
+    "desc": "Torta, Refried Beans,\nGuacamole, Pico De Gallo,\nCabbage Salad, Cotija, Lime",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-hotdog": {
+    "name": "Hot Dog",
+    "desc": "",
+    "price": "$11.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-grilledcheese": {
+    "name": "Grilled Cheese",
+    "desc": "",
+    "price": "$9.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-tenders": {
+    "name": "Chicken Tenders & Fries",
+    "desc": "",
+    "price": "$18.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-fries": {
+    "name": "Fries",
+    "desc": "",
+    "price": "$8.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-kidsbox": {
+    "name": "KIDS MEAL BOX",
+    "desc": "",
+    "price": "$18.25",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-cheese": {
+    "name": "Cheese",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-pepperoni": {
+    "name": "Pepperoni",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-veggie": {
+    "name": "Veggie",
+    "desc": "",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-pesto": {
+    "name": "Pesto Margherita",
+    "desc": "Basil Pesto, Roasted Tomato",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-gf": {
+    "name": "Gluten Free Individual Pizza",
+    "desc": "",
+    "price": "$24.00",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
+   "mg-slice": {
+    "name": "BY THE SLICE, EVERY PIZZA",
+    "desc": "",
+    "price": "$10.50",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   }
+  },
+  "wok": {
+   "price": "",
+   "closed": false,
+   "closedText": "",
+   "slots": [],
+   "pool": []
+  },
+  "closed": {
+   "msg": "HOT FOOD SERVED AT 11AM"
+  }
+ }
 }
