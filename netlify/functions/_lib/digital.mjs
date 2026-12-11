@@ -34,7 +34,7 @@ function locked(doc, canPrice) {
     delete it.hidden;
     if (it.special) { delete it.name; delete it.desc; delete it.price; }
     if (canPrice) { delete it.price; delete it.desc; delete it.descSet; }
-    for (const o of Array.isArray(it.opts) ? it.opts : []) if (o && (canPrice || it.special)) delete o.price;
+    for (const o of Array.isArray(it.opts) ? it.opts : []) { if (o) delete o.hidden; if (o && (canPrice || it.special)) delete o.price; }   // anyone may switch an add-on off
   }
   delete d.cols;   // column layout is free to change; wellFormed() keeps each dish on its own board
   delete d.closed;   // the Closed screen message is free to change; wellFormed() checks it
@@ -90,7 +90,7 @@ function upgrade(doc, seed) {
     if (!sv.special) { t.name = sv.name; if (!t.descSet) t.desc = sv.desc; }   // leadership wording stays
     const newPrices = sv.pv && t.pv !== sv.pv; if (newPrices) { t.price = sv.price; t.pv = sv.pv; }   // a new design's prices replace saved ones once
     const old = Array.isArray(t.opts) ? t.opts : [];
-    t.opts = (sv.opts || []).map((o, k) => ({ ...o, price: !newPrices && old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
+    t.opts = (sv.opts || []).map((o, k) => ({ ...o, hidden: !!(old[k] && old[k].name === o.name && old[k].hidden), price: !newPrices && old[k] && old[k].name === o.name && typeof old[k].price === "string" ? old[k].price : o.price }));
   }
   if (d.wok && seed.wok) {
     const have = new Set([...(d.wok.slots || []), ...(d.wok.pool || [])]);
