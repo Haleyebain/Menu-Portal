@@ -731,7 +731,7 @@ function blockHTML(b, list) {
       if (themeOf() === "c9") {
         const name = [L === "bottle" ? it.bin : "", it.producer, it.wine].map(trimSp).filter(x => x.trim()).join(" ");
         const org = L === "simple" ? "" : originLine(it);
-        return `<div class="c9i" data-id="${it.id}"><span class="c9-t"><span class="c9-n">${br(up(name))}</span>${org ? ` <span class="c9-d">&nbsp;${br(org)}</span>` : ""}</span>${priceHTML ? `<span class="c9-dots" data-pdf-dots></span>` : `<span style="flex:1"></span>`}<span class="c9-p">${priceHTML}</span></div>`;
+        return `<div class="c9i" data-id="${it.id}"><span class="c9-t"><span class="c9-n">${br(up(name))}</span>${org ? ` <span class="c9-d">&nbsp;${br(org)}</span>` : ""}</span><span class="c9-dots" data-pdf-dots></span><span class="c9-p">${priceHTML}</span></div>`;
       }
       if (themeOf() === "alpin") {
         const name = [L === "bottle" ? it.bin : "", it.producer, it.wine].map(trimSp).filter(x => x.trim()).join(" ");
