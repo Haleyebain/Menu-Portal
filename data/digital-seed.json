@@ -1755,7 +1755,7 @@
     "opts": []
    },
    "bml-kidsprice": {
-    "name": "EVERY KIDS PASTA",
+    "name": "KIDS PASTA HEADING AND PRICE",
     "desc": "",
     "price": "$10.25",
     "special": false,
@@ -1771,12 +1771,13 @@
     "opts": []
    },
    "bml-speciality": {
-    "name": "Speciality",
+    "name": "SPECIALITY",
     "desc": "",
     "price": "",
-    "special": false,
+    "special": true,
     "hidden": false,
-    "opts": []
+    "opts": [],
+    "badge": "title"
    },
    "bml-pepperoni": {
     "name": "Pepperoni",
@@ -1866,6 +1867,31 @@
     "special": false,
     "hidden": true,
     "opts": []
+   },
+   "bml-soupspecial2": {
+    "name": "",
+    "desc": "",
+    "price": "$14.25",
+    "special": true,
+    "hidden": true,
+    "opts": [],
+    "badge": "soupspecial"
+   },
+   "bml-grillspecial": {
+    "name": "",
+    "desc": "",
+    "price": "",
+    "special": true,
+    "hidden": true,
+    "opts": []
+   },
+   "bml-pastaspecial": {
+    "name": "",
+    "desc": "",
+    "price": "",
+    "special": true,
+    "hidden": true,
+    "opts": []
    }
   },
   "wok": {
@@ -1876,7 +1902,7 @@
    "pool": []
   },
   "closed": {
-   "msg": ""
+   "msg": "HOT FOOD SERVED AT 11AM"
   }
  }
 }
