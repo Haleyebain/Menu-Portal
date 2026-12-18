@@ -32,8 +32,8 @@ function locked(doc, canPrice) {
   for (const it of Object.values(d.items || {})) {
     if (!it || typeof it !== "object") continue;
     delete it.hidden;
-    if (it.special) { delete it.name; delete it.desc; delete it.price; }
-    if (canPrice) { delete it.price; delete it.desc; delete it.descSet; }
+    if (it.special) { delete it.name; delete it.desc; delete it.price; delete it.tags; }
+    if (canPrice) { delete it.price; delete it.desc; delete it.descSet; delete it.tags; }   // tags: dietary markers (gf, df, v)
     for (const o of Array.isArray(it.opts) ? it.opts : []) { if (o) delete o.hidden; if (o && (canPrice || it.special)) delete o.price; }   // anyone may switch an add-on off
   }
   delete d.cols;   // column layout is free to change; wellFormed() keeps each dish on its own board
@@ -52,7 +52,7 @@ function wellFormed(doc) {
   if (!doc || typeof doc !== "object" || !doc.items || typeof doc.items !== "object" || !doc.wok) return false;
   for (const it of Object.values(doc.items)) {
     if (!it || typeof it !== "object" || typeof it.hidden !== "boolean") return false;
-    for (const k of ["name", "desc", "price"]) if (it[k] != null && (typeof it[k] !== "string" || it[k].length > MAX_TEXT)) return false;
+    for (const k of ["name", "desc", "price", "tags"]) if (it[k] != null && (typeof it[k] !== "string" || it[k].length > MAX_TEXT)) return false;
     for (const o of Array.isArray(it.opts) ? it.opts : []) if (o && o.price != null && (typeof o.price !== "string" || o.price.length > 40)) return false;
   }
   const w = doc.wok;
