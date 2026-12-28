@@ -528,6 +528,14 @@
     "hidden": false,
     "opts": []
    },
+   "sd-martini": {
+    "name": "BELVEDERE ESPRESSO MARTINI",
+    "desc": "Belvedere, Kahlúa, Fresh Cold Brew, Vanilla",
+    "price": "",
+    "special": false,
+    "hidden": false,
+    "opts": []
+   },
    "sd-sarti": {
     "name": "SARTI SPRITZ",
     "desc": "Sarti Rosa Aperitivo, Prosecco, Fever-Tree Club Soda, Orange",
@@ -590,14 +598,6 @@
     "price": "+$1",
     "special": false,
     "hidden": false,
-    "opts": []
-   },
-   "g3-80th": {
-    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
-    "desc": "",
-    "price": "",
-    "special": false,
-    "hidden": true,
     "opts": []
    }
   },
@@ -1186,7 +1186,20 @@
     "price": "",
     "special": false,
     "hidden": false,
-    "opts": []
+    "opts": [
+     {
+      "name": "CROISSANT",
+      "price": "",
+      "small": true,
+      "noPrice": true
+     },
+     {
+      "name": "BAGEL",
+      "price": "",
+      "small": true,
+      "noPrice": true
+     }
+    ]
    },
    "up-choicemeat": {
     "name": "CHOICE OF: HAM | BACON | NONE",
@@ -1213,14 +1226,6 @@
     "hidden": false,
     "opts": [],
     "pv": "20261209"
-   },
-   "uh-80th": {
-    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
-    "desc": "",
-    "price": "",
-    "special": false,
-    "hidden": true,
-    "opts": []
    }
   },
   "wok": {
@@ -1571,14 +1576,6 @@
     "special": false,
     "hidden": false,
     "opts": []
-   },
-   "mg-80th": {
-    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
-    "desc": "",
-    "price": "",
-    "special": false,
-    "hidden": true,
-    "opts": []
    }
   },
   "wok": {
@@ -1858,14 +1855,6 @@
     "price": "$11.50",
     "special": false,
     "hidden": false,
-    "opts": []
-   },
-   "bml-80th": {
-    "name": "80TH ANNIVERSARY BURGER COMBO SPECIAL",
-    "desc": "",
-    "price": "",
-    "special": false,
-    "hidden": true,
     "opts": []
    },
    "bml-soupspecial2": {
