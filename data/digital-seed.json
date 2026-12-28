@@ -892,6 +892,14 @@
     "hidden": false,
     "opts": []
    },
+   "ug-hotdog": {
+    "name": "HOT DOG",
+    "desc": "",
+    "price": "$11",
+    "special": false,
+    "hidden": true,
+    "opts": []
+   },
    "ug-minidogs": {
     "name": "BOX OF MINI DOGS",
     "desc": "Tossed in sweet Ullr-Q sauce",
